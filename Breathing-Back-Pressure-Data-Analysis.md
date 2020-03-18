@@ -3,3 +3,9 @@ I've uploaded some [datasets](https://github.com/jcl5m1/ventilator/tree/master/d
 ![plots](https://github.com/jcl5m1/ventilator/blob/master/images/data_analysis_20200317.jpg?raw=true)
 
 This uses the [visualization code here](https://github.com/jcl5m1/ventilator/blob/master/data_analysis/visualize.py).
+
+
+Current sensing is using this version of the schematic.  It uses a 0.1 ohm 1 watt current sensing resistor.  As the current draw by the BLDC motor goes up, the voltage across the sense resistor increases. This voltage passes through a small RC filter to smooth out noise before being read by an analog input on the Arduino.  The reference voltage is a 1.1V internal reference which gives ~1mV of resolution using the 10bit ADC, which corresponds to ~10mA current resolution.
+
+![schematic](https://github.com/jcl5m1/ventilator/blob/master/images/schematic_20200317.2.jpg?raw=true)
+

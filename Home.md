@@ -1,1 +1,1 @@
-Welcome to the ventilator wiki!
+This wiki is for supplementary info that changes too quickly for updating the [README](https://github.com/jcl5m1/ventilator). I may starting migrating some information to here.

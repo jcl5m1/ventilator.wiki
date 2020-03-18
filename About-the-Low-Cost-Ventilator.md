@@ -1,1 +1,0 @@
-This wiki is for suppimentary info that changes too quickly for the Readme. I will starting migrating information here.

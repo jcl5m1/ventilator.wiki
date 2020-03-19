@@ -36,10 +36,8 @@ Non-invasive interfaces like masks and mouth pieces are likely to aerosolize dro
 
 ## 5.  Triggering the BiPAP on patient inspiration is more about patient comfort and may not be necessary to be effective.  If the choice is between being uncomfortable or not being able to breathe, people will likely choose being uncomfortable.
 
-When the BiPAP inspiration/expiration cycles do not align with the breathing cycle, it is uncomfortable because the machine "fights" with the patient.  Modern BiPAP's detect the beginning of a breath and let the patient drive the breathing cycle enhancing comfort.  But based on the conversation so far, this was not essential for useful treatment.  A conscious patient can align to the machine.  It is not clear what happens when the patient is unconscious, such as sleeping.  The current hypothesis is that it may lead to a poor nights sleep but the patient will still receive airflow as long as the rate is reasonable.  Ventilators have a "backup rate" which forces air into the patient in the event they don't take a breath in a target time period.  This is the same as the open loop BiPAP operation.
+When the BiPAP inspiration/expiration cycles do not align with the breathing cycle, it is uncomfortable because the machine "fights" with the patient.  Modern BiPAP's detect the beginning of a breath and let the patient drive the breathing cycle enhancing comfort.  But based on the conversation so far, this did not seem to be essential for useful treatment.  A conscious patient can synchronize their breathing to the machine.  It is not clear what happens when the patient is unconscious, such as sleeping.  The current hypothesis is that it may lead to a poor nights sleep but the patient will still receive airflow as long as the rate is reasonable.  Ventilators have a "backup rate" which forces air into the patient in the event they don't take a breath within a target time period.  This is the same as the open loop BiPAP operation.
 
-## 6. The only difference between BiPAP  and PEEP is that BiPAP is the terminology used with a non-invasive interface (like a mask) and PEEP is the terminology used with intubation.  Otherwise they both refer to having a set positive pressure during the exhalation phase.
-
-
+## 6. The only difference between BiPAP and PEEP is that BiPAP is the terminology used with a non-invasive interface (like a mask) and PEEP is the terminology used with intubation.  Otherwise they both refer to having a set positive pressure during the exhalation phase.
 
 (more to come)

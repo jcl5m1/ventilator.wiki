@@ -6,8 +6,13 @@ Proper ventilators have many more features that allow physicians to specify thin
 
 At 40cm/H20, over expansion risks with traditional ventilators are high enough that treatment should consider moving to [High-Frequency Oscillatory Ventilation (HFOV)](https://www.youtube.com/results?search_query=High+Frequency+Oscillatory+Ventilation) which replaces large inhale/exhale cycles with rapid (3Hz-15Hz) small  breaths at medium pressure.  This keeps eliminates the extreme expansion and contraction of a typical ventilator minimizing mechanical stress on the lung tissue. Every piece of equipment has its place.  
 
-In the event that ventilators are not available, and other secondary hospital equipment that could act as a ventilator (such as anesthesia machines) are exhausted, CPAP/BiPAP machines do have a niche role in helping people that are not in need of high pressure (30cm/H20) care.  These might include early on-set stages of illness, recovery stages after high-pressure care is no longer necessary, or in environments where there no alternatives such as self-quarantine.  Additional sensing is required to make it less likely to cause tissue damage at pressures above 20cm/H20.
+In the event that ventilators are not available, and other secondary hospital equipment that could act as a ventilator (such as anesthesia machines) are exhausted, non-invasive ventilation such as CPAP/BiPAP machines do have a niche role in helping people that are not in need of high pressure (30cm/H20) care.  These might include early on-set stages of illness, recovery stages after high-pressure care is no longer necessary, or in environments where there no alternatives such as self-quarantine.  Additional sensing is required to make it less likely to cause tissue damage at pressures above 20cm/H20.
 
 Note: I've read anecdotal evidence that BiPAPs were helpful in Wuhan, but it was not authoritative evidence to reference.
+
+## 2.  At a high level, the goal is to get enough air into the lungs to keep the patient alive without causing unnecessary stress on infected lung tissue.
+
+Pushing air into the lungs is an attempt to force the lung [alveoli](https://en.wikipedia.org/wiki/Pulmonary_alveolus) to continue exchanging O2 and CO2 in order to keep blood O2 levels at an acceptable level.  However, the when lung tissue is infected the elasticity is reduced requiring more force to  breath in and also increasing the risk of damage.  It's like a party balloon that is getting stiffer and more "brittle", which can lead to "cracks" or ruptures.  
+
 
 (more coming)

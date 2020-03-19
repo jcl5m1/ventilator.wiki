@@ -1,4 +1,4 @@
-On 2020/03/18, I was able to spend a of couple hours talking to a pulmonologist to better understand the critical functions, and concerns in operating a full featured ventilator.  Here are my summary notes and my non-expert interpretation of the discussion. This is not direct medical advice. I welcome additional expert opinions.
+On 2020/03/18, I was able to spend a couple of hours talking to a pulmonologist to better understand the critical functions, and concerns in operating a full featured ventilator.  Here are my summary notes and my non-expert interpretation of the discussion. This is not direct medical advice. I welcome additional expert opinions.
 
 ## 1. A device like this, if configured reasonably, could be helpful if you are "up a creek without a paddle", in self-quarantine conditions, in early onset, or in the recovery stages when critical support from a real ventilator is no longer needed.
 

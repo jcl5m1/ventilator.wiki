@@ -16,5 +16,12 @@ Pushing air into the lungs is an attempt to force the lung [alveoli](https://en.
 
 ![loop display](https://github.com/jcl5m1/ventilator/blob/master/images/loop%20display.JPG?raw=true)
 
+On the left shows the the loop created in a volume-pressure plot created by the inspiration/expiration cycle of a breath.  Like a balloon, during inspiration, it takes a bit of pressure to begin the expansion and then as the lungs reach capacity the volume no longer increases given more pressure creating this S curve.  On expiration, pressure drop rapidly as the lungs contract and the returns back to it's original state.  This relationship between the pressure required to achieve a specific volume, particularly in the inspiration phase is a function of the compliance of the lung tissue.  As the patient get less healthy, the lung tissue compliance decreases requiring more pressure to achieve the same volume: 
+
+![lung compliance](https://www.derangedphysiology.com/php/Respiratory-failure-and-mechanical-ventilation/images/influence%20of%20changes%20in%20lung%20compliance%20on%20the%20pressure-volume%20curve%20in%20CMV.jpg)
+
+The blue cycle is a healthy individual, the red cycle is an unhealthy individual.  As you can see, in the unhealthy state increasing pressure achieves diminishing returns on more volume.  In the blue/healthy cycle, the target volume is achieved with much less pressure and never flattens out.  This plot is one of the main ways physicians can determine "how much is more pressure worth it?" and "how complaint is the lung tissue?".  
+
+
 
 (more coming)

@@ -1,6 +1,7 @@
 On 2020/03/18, I was able to spend a couple of hours talking to a pulmonologist to better understand the critical functions, and concerns in operating a full featured ventilator.  Here are my summary notes and my non-expert interpretation of the discussion. This is not direct medical advice. I welcome additional expert opinions.
 
 ## 1. Prioritizing professional care is always advised.
+If professional care is available, you should do not pursue using anything like this.  This is not an alternative and should not delay seeking available care.  You put yourself and other caregivers at risk.  Projects like run the risk of making it too easy to be harmful.  I fully agree with this.  I also really appreciate medical professionals willing to engage in the education of folks like me (and interested parties) about what the risks are, what the trade offs, and how they could be mitigated with educated usage or technology.  Thank you to those who are willing to engage in the education.
 
 ## 2. If configured reasonably, a device like this could be helpful if you are "up a creek without a paddle" and professional care is unavailable, in self-quarantine conditions, in early onset, or in the recovery stages when critical support from a real ventilator is no longer needed.
 

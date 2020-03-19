@@ -12,7 +12,9 @@ Note: I've read anecdotal evidence that BiPAPs were helpful in Wuhan, but it was
 
 ## 2.  At a high level, the goal is to get enough air into the lungs to keep the patient alive without causing unnecessary stress on infected lung tissue.
 
-Pushing air into the lungs is an attempt to force the lung [alveoli](https://en.wikipedia.org/wiki/Pulmonary_alveolus) to continue exchanging O2 and CO2 in order to keep blood O2 levels at an acceptable level.  However, the when lung tissue is infected the elasticity is reduced requiring more force to  breath in and also increasing the risk of damage.  It's like a party balloon that is getting stiffer and more "brittle", which can lead to "cracks" or ruptures.  
+Pushing air into the lungs is an attempt to force the lung [alveoli](https://en.wikipedia.org/wiki/Pulmonary_alveolus) to continue enough O2/CO2 exchanging in order to keep blood O2 levels at an acceptable level.  However when the lungs are infected, the tissue compliance is reduced requiring more pressure to reach the same volume of air.  That increase in pressure also increases the risk of damage.  It's like a party balloon that is getting stiffer and more "brittle" which can lead to "cracks" causing it to pop when you blow too hard.  So you have to balance getting enough air into lungs to survive without pushing too hard and damaging the tissue.  Ventilators have a something called a Loop Display: [Fundamentals of Mechanical Ventilation, R.Chatburn](https://my.clevelandclinic.org/-/scassets/files/org/respiratory/fundamentals-of-mechanical-ventilation.ashx?la=en) 
+
+![loop display](https://github.com/jcl5m1/ventilator/blob/master/images/loop%20display.JPG?raw=true)
 
 
 (more coming)

@@ -47,4 +47,4 @@ Now you can attach the filter and the battery.  You now have a functional filter
 
 ![assembly](https://github.com/jcl5m1/ventilator/blob/master/images/pump%20assembly.jpg?raw=true)
 
-Attach the hose, put it in a backpack, and attached your headgear/face protection and you have a PAPR.
+Attach the hose, put it in a backpack, attach your headgear/face protection, and you have a PAPR!

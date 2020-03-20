@@ -1,5 +1,7 @@
 ![backpack](https://github.com/jcl5m1/ventilator/blob/master/images/PAPR_backpack%202.jpg?raw=true)
 
+Last updated 2020/03/20
+
 Building a DIY ventilator is fairly controversial and carries a high risk to yourself, the patient, and others around you.  However, a safe reasonable [Powered Air Purifying Respirator (PAPR)](https://en.wikipedia.org/wiki/Powered_air-purifying_respirator) can be created using the same off the shelf parts.   PAPRs are effective pieces of Personal Protective Equipment (PPE) that could be helpful to caregivers and will also be in extremely short supply. You may be able to save many more lives by building a PAPR that protects a caregiver than a mediocre ventilator for one patient.
 
 For context of the urgency, [CDC guidance now includes using scarves and bandanas due to mask shortages.](https://www.cnn.com/world/live-news/coronavirus-outbreak-03-19-20-intl-hnk/h_61eeddcaa97731860d3b952f3351c488)

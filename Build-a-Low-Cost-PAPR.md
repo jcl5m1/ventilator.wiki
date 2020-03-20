@@ -6,11 +6,11 @@ This requires using a [full face CPAP mask](https://www.amazon.com/Resmed-AirFit
 
 ![PAPR facemask](https://github.com/jcl5m1/ventilator/blob/master/images/PAPR_shield.jpg?raw=true)
 
- A [full hood](https://www.amazon.com/North-Primair-Assembly-Tyvek-Pa111/dp/B00197MSXU/ref=sr_1_5?dchild=1&keywords=papr+hood&qid=1584669760&sr=8-5) is likely better than the above setup since it will be safer to clean without run off getting into your mouth and eyes as you take it off.  All the cracks and crannies around the mask and goggles could trap droplets of virus.  I don't happen to have a hood, and buying one now competes for the same supplies that healthcare workers need.
+ A [full hood](https://www.amazon.com/North-Primair-Assembly-Tyvek-Pa111/dp/B00197MSXU/ref=sr_1_5?dchild=1&keywords=papr+hood&qid=1584669760&sr=8-5) is likely better than the above setup since it will be safer to clean without run off getting into your mouth and eyes as you take it off.  All the cracks and crannies around the mask and goggles could trap droplets of virus.  I don't happen to have a hood since buying one now would compete for the same supplies that healthcare workers need.
 
 ![hood](https://m.media-amazon.com/images/I/71qbP11ifaL._AC_UL320_ML3_.jpg)
 
-This also requires using attaching an appropriate level air filter to the blower intake.  
+This also requires attaching an appropriate level air filter to the blower intake.  
 
 This is an adapter plate for a [NATO 40mm gas mask filter cartridge](https://www.amazon.com/MIRA-Cartridge-Respiratory-Protection-Filter/dp/B07L38TYSF/ref=sr_1_2?keywords=40mm+gas+mask+filters&qid=1584418565&sr=8-2).  These filters are available with [CBRN](https://en.wikipedia.org/wiki/CBRN_defense) ratings which are needed for viral and bacterial defense similar to those [approved by the CDC/NIOSH](https://www.cdc.gov/niosh/npptl/standardsdev/cbrn/papr/default.html). Download [[3D model]](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/NATO_40mm_adapter.stl) [[Fusion 360 link]](https://a360.co/3914gXs)
 

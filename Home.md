@@ -2,3 +2,25 @@ This wiki is for supplementary info that changes too quickly for updating the [R
 
 
 Check out the links to the right ---------->
+
+
+***
+
+
+# Updates:
+
+2020-03-19-6PM PST: added comment PAPR alternative wiki page.
+
+2020-03-19-8AM PST: added comment about building a PAPR alternative
+
+2020-03-18-10PM PST: added link to notes from chatting with a pulmonologist
+
+2020-03-18-2PM PST: added some information about pressure capabilities and todo around minute volume measurement
+
+2020-03-18-9AM PST: added to do about capturing exhaust droplets
+
+2020-03-18-9AM PST: added to do about reprogramming CPAPs
+
+2020-03-18-3AM PST: added youtube video
+
+2020-03-17-11PM PST: added current/breathing datasets, plots, and wiki for discussing analysis, and this update section

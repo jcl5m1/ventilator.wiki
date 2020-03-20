@@ -6,7 +6,7 @@ Building a DIY ventilator is fairly controversial and carries a high risk to you
 
 As an indicator of the urgency and lack of PPE, [CDC Crisis/Alternate Strategies](https://www.cdc.gov/coronavirus/2019-ncov/hcp/respirators-strategy/crisis-alternate-strategies.html) guidance includes a reference to research on the [effectiveness of sweatshirts, T-shirts, towels, scarves as respirators](https://www.ncbi.nlm.nih.gov/pubmed/20584862).  PAPRs are regulated by [National Institute for Occupational Safety and Health (NIOSH)](https://www.ncbi.nlm.nih.gov/books/NBK294223/) rather than the FDA and seem much easier to realistically achieve test requirements by a DIY community.
 
-For details on the base build, [see the main page](https://github.com/jcl5m1/ventilator).  The software and hardware are currently the same with the exceptions below.  Using a [12V/142Wh battery](https://www.amazon.com/gp/product/B07H8F5HYJ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) should run this pump for about 28 hours at low speed.
+For details on the base build, [see the main page](https://github.com/jcl5m1/ventilator).  The software and hardware are currently the same with the exceptions below.  A [12V/142Wh battery](https://www.amazon.com/gp/product/B07H8F5HYJ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) should be able run this pump for about 24 hours at low speed.  Minimum flow rate measurement is TBD.
 
 ## Face Protection
 

@@ -2,7 +2,7 @@
 
 Building a DIY ventilator is fairly controversial and carries a much higher risk to yourself, the patient, and others around you.  However, a reasonable Powered Air Purifying Respirator (PAPR) can be created using the same parts. PAPRs will also likely e in extremely short supply for caregivers.  You may be able to save many more lives by building a PAPR that protects a caregiver than a mediocre ventilator for one patient.
 
-For details on the base build, [see the main page](https://github.com/jcl5m1/ventilator).  The software and hardware are currently the same with the exceptions below:
+For details on the base build, [see the main page](https://github.com/jcl5m1/ventilator).  The software and hardware are currently the same with the exceptions below.  Using a [12V/142Wh battery](https://www.amazon.com/gp/product/B07H8F5HYJ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) should run this pump for about 28 hours at the low speed.
 
 ## Face Protection
 

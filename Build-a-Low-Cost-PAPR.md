@@ -6,7 +6,7 @@ This requires using a [full face CPAP mask](https://www.amazon.com/Resmed-AirFit
 
 ![PAPR facemask](https://github.com/jcl5m1/ventilator/blob/master/images/PAPR.jpg?raw=true)
 
-![hood](https://images-na.ssl-images-amazon.com/images/I/71qbP11ifaL._SL1138_.jpg){:height="50%" width="50%"}
+![hood](https://m.media-amazon.com/images/I/71qbP11ifaL._AC_UL320_ML3_.jpg)
 
 This also requires using attaching an appropriate level air filter to the blower intake.  
 

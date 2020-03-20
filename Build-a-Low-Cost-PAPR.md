@@ -6,7 +6,9 @@ This requires using a [full face CPAP mask](https://www.amazon.com/Resmed-AirFit
 
 ![PAPR facemask](https://github.com/jcl5m1/ventilator/blob/master/images/PAPR.jpg?raw=true)
 
-This requires using attaching an appropriate level air filter to the blower intake.  
+![hood](https://images-na.ssl-images-amazon.com/images/I/71qbP11ifaL._SL1138_.jpg)
+
+This also requires using attaching an appropriate level air filter to the blower intake.  
 
 This is an adapter plate for a [NATO 40mm gas mask filter cartridge](https://www.amazon.com/MIRA-Cartridge-Respiratory-Protection-Filter/dp/B07L38TYSF/ref=sr_1_2?keywords=40mm+gas+mask+filters&qid=1584418565&sr=8-2).  These filters are available with [CBRN](https://en.wikipedia.org/wiki/CBRN_defense) ratings which are needed for viral and bacterial defense similar to those [approved by the CDC/NIOSH](https://www.cdc.gov/niosh/npptl/standardsdev/cbrn/papr/default.html). Download [[3D model]](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/NATO_40mm_adapter.stl) [[Fusion 360 link]](https://a360.co/3914gXs)
 

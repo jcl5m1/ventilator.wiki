@@ -1,16 +1,17 @@
 ![backpack](https://github.com/jcl5m1/ventilator/blob/master/images/PAPR_backpack.jpg?raw=true)
 
-Since building a DIY ventilator is fairly controversial, and carries much higher risk.  The parts for the original project also work as a potential Powered Air Purifying Respirator (PAPR).  This is a much less riskier and is likely to also be in extremely short supply for caregivers. 
+Since building a DIY ventilator is fairly controversial, and carries much higher risk.  The parts for the original project also work as a potential Powered Air Purifying Respirator (PAPR).  This is a much less riskier and is likely to also be in extremely short supply for caregivers. For details on the base build, [see the main page](https://github.com/jcl5m1/ventilator).  The software and hardware are currently the same with the exceptions below:
 
 This requires using a [full face CPAP mask](https://www.amazon.com/Resmed-AirFit-Frame-System-Cushion/dp/B07C9MR5RS/ref=sr_1_1_sspa?crid=1WRWI7KLVQA3N&dchild=1&keywords=airfit+f20&qid=1584668231&sprefix=airfit%2Caps%2C210&sr=8-1-spons&psc=1&smid=A259WN8J4HIVH5&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExVFpXTlQ2OTgyQzhNJmVuY3J5cHRlZElkPUEwMzQwNzQ2M0lNRTlWUlhRVFhCTiZlbmNyeXB0ZWRBZElkPUEwODAyMjIyODUzVUEzMzZWSzZPJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==) to cover the mouth and nose and swimming googles to protect the eyes.  I require wear glass, but swimming goggles are [available with fixed prescriptions](https://www.amazon.com/gp/product/B019O6KTS8/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1).
 
 ![PAPR facemask](https://github.com/jcl5m1/ventilator/blob/master/images/PAPR.jpg?raw=true)
 
-This requires using attaching an appropriate level air filter to the blower intake.  This is an adapter plate for a [NATO 40mm gas mask filter cartridge](https://www.amazon.com/MIRA-Cartridge-Respiratory-Protection-Filter/dp/B07L38TYSF/ref=sr_1_2?keywords=40mm+gas+mask+filters&qid=1584418565&sr=8-2).  These filters are available with [CBRN](https://en.wikipedia.org/wiki/CBRN_defense) ratings which are needed for viral and bacterial defense similar to those [approved by the CDC/NIOSH](https://www.cdc.gov/niosh/npptl/standardsdev/cbrn/papr/default.html). Download [[3D model]](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/NATO_40mm_adapter.stl) [[Fusion 360 link]](https://a360.co/3914gXs)
+This requires using attaching an appropriate level air filter to the blower intake.  
+
+This is an adapter plate for a [NATO 40mm gas mask filter cartridge](https://www.amazon.com/MIRA-Cartridge-Respiratory-Protection-Filter/dp/B07L38TYSF/ref=sr_1_2?keywords=40mm+gas+mask+filters&qid=1584418565&sr=8-2).  These filters are available with [CBRN](https://en.wikipedia.org/wiki/CBRN_defense) ratings which are needed for viral and bacterial defense similar to those [approved by the CDC/NIOSH](https://www.cdc.gov/niosh/npptl/standardsdev/cbrn/papr/default.html). Download [[3D model]](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/NATO_40mm_adapter.stl) [[Fusion 360 link]](https://a360.co/3914gXs)
 
 ![NATO Apart](https://github.com/jcl5m1/ventilator/blob/master/images/NATO_apart.jpg?raw=true) ![NATO attached](https://github.com/jcl5m1/ventilator/blob/master/images/NATO_attached.jpg?raw=true)
 
 This is an adapter plate for a [3M P100 or N95 face mask filter cartridge](https://www.amazon.com/3M-50051138464658-Cartridge-Filter-Organic/dp/B07571LR2K/ref=sr_1_2?crid=36AKE548EW15U&keywords=3m+p100+cartridge&qid=1584418326&sprefix=3m+p100+cartrige%2Caps%2C202&sr=8-2). Download [[3D model]](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/3M_filter_adapter.stl) [[Fusion 360 link]](https://a360.co/2QnQQOU)
 
 ![3M Apart](https://github.com/jcl5m1/ventilator/blob/master/images/3m_apart.jpg?raw=true) ![3M attached](https://github.com/jcl5m1/ventilator/blob/master/images/3m_attached.jpg?raw=true)
-

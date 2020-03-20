@@ -1,9 +1,12 @@
 On 2020/03/18, I was able to spend a couple of hours talking to a pulmonologist to better understand the critical functions, and concerns in operating a full featured ventilator.  Here are my summary notes and my non-expert interpretation of the discussion. This is not direct medical advice. I welcome additional expert opinions.
 
-## 1. Prioritizing professional care is ALWAYS advised.
+## Prioritizing professional care is ALWAYS advised.
 If professional care is available, you SHOULD NOT pursue using anything like this.  This is not an alternative and should not delay seeking available care.  You put yourself, the patient, and other caregivers at risk.  Projects like run the risk of making it too easy to be harmful.  I fully agree with this.  I also really appreciate medical professionals willing to engage in the discussion/education of folks like me (and interested parties) about what the risks are, what the trade offs are, how important are different factors, and how they could be mitigated with more educated usage or better technology.  Thank you to those who are willing to engage in the education.
 
-## 2. If configured reasonably, a device like this could be helpful if you are "up a creek without a paddle" and professional care is unavailable, in self-quarantine conditions, in early onset, or in the recovery stages when critical support from a real ventilator is no longer needed.
+## Consider building a PAPR instead
+As an alternative to building a DIY ventilator, this exact device can also become a reasonable [low-cost Powered Air Purifying Respirator (PAPR)](https://github.com/jcl5m1/ventilator/wiki/Build-a-Low-Cost-PAPR) with filter adapter.  PAPRs are effective pieces of Personal Protective Equipment (PPE) that could be helpful to caregivers. PAPRs will also be in extremely short supply and are much less risky and less controversial than building a DIY Ventliator.  You may be able to save many more lives by building a PAPR that protects a caregiver than medicore ventilator for a patient.
+
+## If configured reasonably, a device like this could be helpful if you are "up a creek without a paddle" and professional care is unavailable, in self-quarantine conditions, in early onset, or in the recovery stages when critical support from a real ventilator is no longer needed.
 
 Proper ventilators have many more features that allow physicians to specify things like target absolute volume and pressure cycles tuned to the specific patient, O2 percentages, tools to monitor the compliance of the lung tissue, as well as balancing other risk factors that might cause [barotrauma](https://en.wikipedia.org/wiki/Barotrauma).  This includes considerations around non-uniform tissue strength in the lungs which might rupture, presence of liquids, pressure spikes due to coughing, mechanical issues in the chest cavity such as the rib cage, and a host of other conditional complications that might require exceptions to any rule. As you go beyond 20cm/H20, the risk that patient specific issues and lung health conditions could result in tissue damage goes up significantly.  Again, prioritizing professional care is always advised  
 
@@ -13,7 +16,7 @@ In the event that ventilators are not available, and other hospital equipment th
 
 Note: I've read anecdotal evidence that BiPAPs were helpful in Wuhan, but it was not authoritative evidence to reference.
 
-## 3.  At a high level, the goal is to get enough air into the lungs to keep the patient alive without causing unnecessary stress on infected lung tissue.
+## At a high level, the goal is to get enough air into the lungs to keep the patient alive without causing unnecessary stress on infected lung tissue.
 
 Pushing air into the lungs is an attempt to force the lung [alveoli](https://en.wikipedia.org/wiki/Pulmonary_alveolus) into continuing enough O2/CO2 exchange to keep blood O2 levels at an acceptable level.  However when the lungs are infected, the tissue compliance is reduced requiring more pressure to reach the same volume of air.  That increase in pressure also increases the risk of damage.  It's like a balloon with rubber material that is getting stiffer and more "brittle" which can lead to "cracks" causing it to pop when you blow too hard.  So you have to strike a balance between getting enough air into lungs to survive without pushing too hard damaging the tissue.  To monitor this compliance, ventilators have something called a loop display [from [Fundamentals of Mechanical Ventilation, R.Chatburn](https://my.clevelandclinic.org/-/scassets/files/org/respiratory/fundamentals-of-mechanical-ventilation.ashx?la=en)]
 
@@ -29,23 +32,23 @@ As shown, these loop displays require absolute measurements of both volume and p
 
 Initial setup of a ventilator often starts with testing an educated guess given the properties of a patient, watching how the patient's body responds - such as observing the chest rising or watching where the loop display curves flatten out.  Then the settings are then tweaked to "give it a little more" or "back it off a bit".  A simplified interface to bump the pressure up/down with feedback on lung compliance might be sufficient in an emergency situation.
 
-## 4. Alarms, Alarms, Alarms.  Alarms are important.  
+## Alarms, Alarms, Alarms.  Alarms are important.  
 
 Highest priority: If the mask falls off/gets dislodged, sound an alarm.  Next highest priority: If the target pressure/volume/ratio is not getting reached, sound an alarm.  Nice to haves: if the patient is coughing excessively, sound and alarm.  If the patient's lung compliance is changing significantly, sound an alarm. Notifying either the patient or a caregiver that "something is wrong" is a high value feature. 
 
-## 5.  At lower pressures (~25cmH2O and below), intubation typically has more to do with the safety of others rather than a necessity for treatment to the patient.  When aerosolized virus is not a concern, such as isolation or an already "dirty" environment, masks and mouth pieces are likely okay.
+## At lower pressures (~25cmH2O and below), intubation typically has more to do with the safety of others rather than a necessity for treatment to the patient.  When aerosolized virus is not a concern, such as isolation or an already "dirty" environment, masks and mouth pieces are likely okay.
 
 Non-invasive interfaces like masks and mouth pieces are likely to aerosolize droplets containing the virus upon expiration (exhalation) spreading the infection to others in a clean environment like a hospital.  Intubation captures the expelled air and filters it, preventing the spread of the infection.  At higher pressures, there are mechanical reasons why intubation is advantageous.  But at lower pressures, it is not meaningfully advantageous to the quality of the treatment to the patient.  In fact, the invasive nature of intubation exposes the patient to additional health risks.  If professional hospital care is available, that is always preferred.
 
 If the patient is in isolation in a single unit home or if the surrounding environment is already "dirty" with many other sources of aerosolized virus (like an open tent of coughing people), a non-invasive interface like a mask or mouth piece is likely less problematic. **Staying at home in a apartment is NOT true isolation due to potential shared ventilation with other units.** Capturing the exhaled air and filtering it is preferred and may make it palatable to use in more environments.  Since this device is not going to be FDA approved, it is not likely to be used in a hospital anyway.
 
-## 6.  Triggering the BiPAP on patient inhalation is more about patient comfort and may not be necessary to be effective.  If the choice is between being uncomfortable or not being able to breathe, people will likely choose being uncomfortable.
+## Triggering the BiPAP on patient inhalation is more about patient comfort and may not be necessary to be effective.  If the choice is between being uncomfortable or not being able to breathe, people will likely choose being uncomfortable.
 
 When the BiPAP inspiration/expiration cycles do not align with the breathing cycle, it is uncomfortable because the machine "fights" with the patient.  Modern BiPAPs can detect the beginning of a breath and let the patient drive the breathing cycle enhancing comfort.  But based on the conversation so far, this did not seem to be essential for useful treatment.  A conscious patient can synchronize their breathing to the machine.  It is not clear what happens when the patient is unconscious, such as sleeping.  The current hypothesis is that it may lead to a poor nights sleep but the patient will still receive airflow as long as the set rate is reasonable.  Ventilators have a "backup rate" setting which forces air into the patient in the event they don't take a breath within a target time period.  This is the same as the open loop BiPAP operation.
 
-## 7. The only difference between BiPAP and PEEP is that BiPAP is the terminology used with a non-invasive interface (like a mask) and PEEP is the terminology used with intubation.  Otherwise they both refer to having a set positive pressure during the exhalation phase.
+## The only difference between BiPAP and PEEP is that BiPAP is the terminology used with a non-invasive interface (like a mask) and PEEP is the terminology used with intubation.  Otherwise they both refer to having a set positive pressure during the exhalation phase.
 
-## 8. Open Source Medical Device Guide
+## Open Source Medical Device Guide
 
 A [Facebook group](https://www.facebook.com/groups/670932227050506/) was setup to discuss recommendations around open-source efforts in response to COVID-19.  Here is a [1.0 version of the doc they released](https://docs.google.com/document/d/1-71FJTmI1Q1kjSDLP0EegMERjg_0kk_7UfaRE4r66Mg/preview?fbclid=IwAR2YobcG36UfWAR7uxYT2OpAoppR_y4LoSjcHO_HjGsqN499BmlbWan2uY4#).  Most of the guidance so far is written in a way that assumes professional care is available.
 

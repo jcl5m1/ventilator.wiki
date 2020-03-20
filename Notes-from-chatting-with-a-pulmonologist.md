@@ -38,7 +38,7 @@ Initial setup of a ventilator often starts with testing an educated guess given 
 
 Highest priority: If the mask falls off/gets dislodged, sound an alarm.  Next highest priority: If the target pressure/volume/ratio is not getting reached, sound an alarm.  Nice to haves: if the patient is coughing excessively, sound and alarm.  If the patient's lung compliance is changing significantly, sound an alarm. Notifying either the patient or a caregiver that "something is wrong" is a high value feature. 
 
-## At lower pressures (~25cmH2O and below), intubation typically has more to do with the safety of others rather than a necessity for treatment to the patient.  When aerosolized virus is not a concern, such as isolation or an already "dirty" environment, masks and mouth pieces are likely okay.
+## At lower pressures (~25cmh2o and below), intubation typically has more to do with the safety of others rather than a necessity for treatment to the patient.  When aerosolized virus is not a concern, such as isolation or an already "dirty" environment, masks and mouth pieces are likely okay.
 
 Non-invasive interfaces like masks and mouth pieces are likely to aerosolize droplets containing the virus upon expiration (exhalation) spreading the infection to others in a clean environment like a hospital.  Intubation captures the expelled air and filters it, preventing the spread of the infection.  At higher pressures, there are mechanical reasons why intubation is advantageous.  But at lower pressures, it is not meaningfully advantageous to the quality of the treatment to the patient.  In fact, the invasive nature of intubation exposes the patient to additional health risks.  If professional hospital care is available, that is always preferred.
 
@@ -49,9 +49,5 @@ If the patient is in isolation in a single unit home or if the surrounding envir
 When the BiPAP inspiration/expiration cycles do not align with the breathing cycle, it is uncomfortable because the machine "fights" with the patient.  Modern BiPAPs can detect the beginning of a breath and let the patient drive the breathing cycle enhancing comfort.  But based on the conversation so far, this did not seem to be essential for useful treatment.  A conscious patient can synchronize their breathing to the machine.  It is not clear what happens when the patient is unconscious, such as sleeping.  The current hypothesis is that it may lead to a poor nights sleep but the patient will still receive airflow as long as the set rate is reasonable.  Ventilators have a "backup rate" setting which forces air into the patient in the event they don't take a breath within a target time period.  This is the same as the open loop BiPAP operation.
 
 ## The only difference between BiPAP and PEEP is that BiPAP is the terminology used with a non-invasive interface (like a mask) and PEEP is the terminology used with intubation.  Otherwise they both refer to having a set positive pressure during the exhalation phase.
-
-## Open Source Medical Device Guide
-
-A [Facebook group](https://www.facebook.com/groups/670932227050506/) was setup to discuss recommendations around open-source efforts in response to COVID-19.  Here is a [1.0 version of the doc they released](https://docs.google.com/document/d/1-71FJTmI1Q1kjSDLP0EegMERjg_0kk_7UfaRE4r66Mg/preview?fbclid=IwAR2YobcG36UfWAR7uxYT2OpAoppR_y4LoSjcHO_HjGsqN499BmlbWan2uY4#).  Most of the guidance so far is written in a way that assumes professional care is available.
 
 (more to come)

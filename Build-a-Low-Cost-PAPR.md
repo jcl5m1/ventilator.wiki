@@ -27,8 +27,19 @@ This is an adapter plate for a [3M P100 or N95 face mask filter cartridge](https
 
 ## The Wrapping
 
-Attaching the filter adapter to the blower easily in a way the minimizes air leakage is a bit tricky.  An approach I found that seems decent is a step I call "the wrapping".  First, use a liberal amount of hot glue around the outside rim of the blower intake (left).  Make sure not to get glue into blower, otherwise it will jam the blower. You press the adapter down, it will create an airtight seal between the blower and the adapter.  Check to make sure glue hasn't been squeezed into the blower intake.  Use a tool to scrape out excess glue.  Then take a roll of electrical tape, and begin wrapping tape around the entire pump crossing over the rim of the adapter (middle).  Use a crossing pattern as if you are wrapping a ball of twine, covering gaps and openings as you go.  The goal is to try to create an airtight seal around the entire device with the exception of the blower output and the wires. Keep the electrical tape tight, and it will conform and stretch, creating good seal.  Don't be shy with the tape. Keep going until you've pass over most areas twice.  In the end you should have a reasonably air tight ball (right).
+Attaching the filter adapter to the blower easily in a way the minimizes air leakage is a bit tricky.  An approach I found that seems decent is a step I call "the wrapping".  Bundle the ESC and the Arduino around the intake of the blower. You will be squeezing the electronics between the blower and the adapter.  So, spread things out and don't overlap parts. The Arduino Nano has a reset button.  make sure that there will enough space that the button is not going to be pressed when the adapter is pressed on.
 
-![glue](https://github.com/jcl5m1/ventilator/blob/master/images/hotglue.jpg?raw=true) ![wrapping](https://github.com/jcl5m1/ventilator/blob/master/images/wrapping.jpg?raw=true) ![wrapped](https://github.com/jcl5m1/ventilator/blob/master/images/wrapped.jpg?raw=true)
+Use hot glue around the outside rim of the blower intake.  Make sure not to get glue into blower, otherwise it will jam the blower. You press the adapter down on the blower aligning the intake and the circular opening on the adapter. The hotglue will create an airtight seal between the blower and the adapter.  Check to make sure glue hasn't been squeezed into the blower intake.  Use a tool to scrape out excess glue from the intake area.  I'd recommend try a little glue at first to just get used to how things will assemble. Then pull it apart and doing again with more glue to ensure an air right seal is formed.  If you put too much glue the first time and you mess up the assembly, it'll be very difficult to get apart again.
 
-Now you can attach the filter, the battery, and put it into a backpack.
+![glue](https://github.com/jcl5m1/ventilator/blob/master/images/hotglue2.jpg?raw=true) 
+
+You should power the blower and Arduino up to make sure everything is still working before doing the next step.  Debugging issues afterwards may be difficult.  Now take a new-ish roll of electrical tape, and begin wrapping tape around the entire pump crossing over the rim of the adapter.  Use a crossing pattern as if you are wrapping a ball of twine, covering gaps and openings as you go.  The goal is to try to create an airtight seal around the entire device with the exception of the blower output and the wires. Keep the electrical tape taught as you go, and it will conform and stretch, creating good air seal.  
+![wrapping](https://github.com/jcl5m1/ventilator/blob/master/images/wrapping.jpg?raw=true)
+
+Don't be shy with the tape.  I used about half a role to make sure I covered any gaps.  Keep going until you've covered all the gaps.  In the end you should have a reasonably air tight ball (right).
+
+![wrapped](https://github.com/jcl5m1/ventilator/blob/master/images/wrapped.jpg?raw=true)
+
+Now you can attach the filter and the battery, and you have a functional filtered air pump.  Just attach the hose, and put it in a backpack.
+
+![assembly](https://github.com/jcl5m1/ventilator/blob/master/images/pump%20assembly.jpg?raw=true)

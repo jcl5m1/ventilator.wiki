@@ -17,29 +17,34 @@ A PAPR should have protection of the mouth and nose, so a [full face CPAP mask](
 
 To filter the ambient air, requires attaching a filter to the pump intake.
 
-This is an adapter plate for a [NATO 40mm gas mask filter cartridge](https://www.amazon.com/MIRA-Cartridge-Respiratory-Protection-Filter/dp/B07L38TYSF/ref=sr_1_2?keywords=40mm+gas+mask+filters&qid=1584418565&sr=8-2).  These filters are available with [CBRN](https://en.wikipedia.org/wiki/CBRN_defense) ratings which are needed for viral and bacterial defense similar to those [approved by the CDC/NIOSH](https://www.cdc.gov/niosh/npptl/standardsdev/cbrn/papr/default.html). Download [[3D model]](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/NATO_40mm_adapter.stl) [[Fusion 360 link]](https://a360.co/3914gXs)
+This is an adapter plate for a [NATO 40mm gas mask filter cartridge](https://www.amazon.com/MIRA-Cartridge-Respiratory-Protection-Filter/dp/B07L38TYSF/ref=sr_1_2?keywords=40mm+gas+mask+filters&qid=1584418565&sr=8-2).  These filters are available with [CBRN](https://en.wikipedia.org/wiki/CBRN_defense) ratings which are needed for viral and bacterial defense similar to those [approved by the CDC/NIOSH](https://www.cdc.gov/niosh/npptl/standardsdev/cbrn/papr/default.html). A 38mm rubber washer can help improve the air seal. Download [[3D model]](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/NATO_40mm_adapter.stl) [[Fusion 360 link]](https://a360.co/3914gXs)
 
 ![NATO Apart](https://github.com/jcl5m1/ventilator/blob/master/images/NATO_apart.jpg?raw=true) ![NATO attached](https://github.com/jcl5m1/ventilator/blob/master/images/NATO_attached.jpg?raw=true)
 
-This is an adapter plate for a [3M P100 or N95 face mask filter cartridge](https://www.amazon.com/3M-50051138464658-Cartridge-Filter-Organic/dp/B07571LR2K/ref=sr_1_2?crid=36AKE548EW15U&keywords=3m+p100+cartridge&qid=1584418326&sprefix=3m+p100+cartrige%2Caps%2C202&sr=8-2).  This are more readily available than the above filters. Download [[3D model]](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/3M_filter_adapter.stl) [[Fusion 360 link]](https://a360.co/2QnQQOU)
+This is an adapter plate for a [3M P100 or N95 face mask filter cartridge](https://www.amazon.com/3M-50051138464658-Cartridge-Filter-Organic/dp/B07571LR2K/ref=sr_1_2?crid=36AKE548EW15U&keywords=3m+p100+cartridge&qid=1584418326&sprefix=3m+p100+cartrige%2Caps%2C202&sr=8-2).  These are more commonly available than the above filters.  The brown rubber washer is pulled from a 3M mask. Download [[3D model]](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/3M_filter_adapter.stl) [[Fusion 360 link]](https://a360.co/2QnQQOU)
 
 ![3M Apart](https://github.com/jcl5m1/ventilator/blob/master/images/3m_apart.jpg?raw=true) ![3M attached](https://github.com/jcl5m1/ventilator/blob/master/images/3m_attached.jpg?raw=true)
 
 ## The Wrapping
 
-Attaching the filter adapter to the blower easily in a way the minimizes air leakage is a bit tricky.  An approach I found that seems decent is a step I call "the wrapping".  Bundle the ESC and the Arduino around the intake of the blower. You will be squeezing the electronics between the blower and the adapter.  So, spread things out and don't overlap parts. The Arduino Nano has a reset button.  make sure that there will enough space that the button is not going to be pressed when the adapter is pressed on.
+Attaching the filter adapter to the blower easily in a way the minimizes air leakage is a bit tricky.  An approach I found that seems decent is what I call "the Wrapping".  Bundle the ESC and the Arduino around the intake of the blower and secure with a few pieces of electrical tape. You will be squeezing the electronics between the blower and the adapter.  So, spread things out and don't overlap parts. The Arduino Nano has a reset button.  Make sure that there will enough clearance when the adapter is pressed on that the button will not be pressed down keeping the board in reset state.
 
-Use hot glue around the outside rim of the blower intake.  Make sure not to get glue into blower, otherwise it will jam the blower. You press the adapter down on the blower aligning the intake and the circular opening on the adapter. The hotglue will create an airtight seal between the blower and the adapter.  Check to make sure glue hasn't been squeezed into the blower intake.  Use a tool to scrape out excess glue from the intake area.  I'd recommend try a little glue at first to just get used to how things will assemble. Then pull it apart and doing again with more glue to ensure an air right seal is formed.  If you put too much glue the first time and you mess up the assembly, it'll be very difficult to get apart again.
+Use some hot glue around the outside rim of the blower intake.  I would first recommend using a just little hot glue to practice first.  Make sure not to get glue into blower, otherwise it will jam the blower. You press the adapter down on the blower aligning the intake and the circular opening on the adapter. The hotglue will create an airtight seal between the blower and the adapter.  Check to make sure glue hasn't been squeezed into the blower intake.  Use a tool to scrape out excess glue from the intake area.  
 
 ![glue](https://github.com/jcl5m1/ventilator/blob/master/images/hotglue2.jpg?raw=true) 
 
-You should power the blower and Arduino up to make sure everything is still working before doing the next step.  Debugging issues afterwards may be difficult.  Now take a new-ish roll of electrical tape, and begin wrapping tape around the entire pump crossing over the rim of the adapter.  Use a crossing pattern as if you are wrapping a ball of twine, covering gaps and openings as you go.  The goal is to try to create an airtight seal around the entire device with the exception of the blower output and the wires. Keep the electrical tape taught as you go, and it will conform and stretch, creating good air seal.  
+At this point, before you do anything else, I would highly recommend testing the blower and Arduino to make sure everything powers up correctly.  Check you didn't short out any wires, or break anything.  Debugging issues afterwards may be very difficult.  Now that you've tried it once and seen how everything will fit together and verified it still works ... pull it apart and do it again with more glue to ensure an air right seal will be formed.  Pulling it apart again after this may be difficult.
+
+Now take a new-ish roll of electrical tape and begin wrapping tape around the entire pump in one long continuous strip as if you a rolling a ball of twine.  Use a crossing pattern going over the bottom of the pump and the rim of the adapter.  Try to covering every gap and opening as you go.  The goal is to try to create an airtight seal around the entire device with the exception of the blower output and the wires. Keep the electrical tape taught as you go, and it will stretch, creating good air seal.
+
 ![wrapping](https://github.com/jcl5m1/ventilator/blob/master/images/wrapping.jpg?raw=true)
 
-Don't be shy with the tape.  I used about half a role to make sure I covered any gaps.  Keep going until you've covered all the gaps.  In the end you should have a reasonably air tight ball (right).
+Don't be shy with the tape.  I used about half a role to make sure I covered any gaps.  Keep going until you've covered all the gaps.  In the end you should have a reasonably air tight pack.
 
 ![wrapped](https://github.com/jcl5m1/ventilator/blob/master/images/wrapped.jpg?raw=true)
 
-Now you can attach the filter and the battery, and you have a functional filtered air pump.  Just attach the hose, and put it in a backpack.
+Now you can attach the filter and the battery.  You now have a functional filtered air pump.  
 
 ![assembly](https://github.com/jcl5m1/ventilator/blob/master/images/pump%20assembly.jpg?raw=true)
+
+Attach the hose, put it in a backpack, and attached your headgear/face protection and you have a PAPR.

@@ -1,10 +1,11 @@
 ![backpack](https://github.com/jcl5m1/ventilator/blob/master/images/PAPR_backpack%202.jpg?raw=true)
 
-Building a DIY ventilator is fairly controversial and carries a much higher risk to yourself, the patient, and others.  The parts for the project also work as a reasonable Powered Air Purifying Respirator (PAPR).  This is a much less risky project and PAPRs will likely also be in extremely short supply for caregivers.  You may be able to save many more lives by building a PAPR that protects a caregiver than a mediocre ventilator for a patient.
+Building a DIY ventilator is fairly controversial and carries a much higher risk to yourself, the patient, and others around you.  The parts for the project also work as a reasonable Powered Air Purifying Respirator (PAPR).  This is a much less risky project and PAPRs will likely also be in extremely short supply for caregivers.  You may be able to save many more lives by building a PAPR that protects a caregiver than a mediocre ventilator for a patient.
 
 For details on the base build, [see the main page](https://github.com/jcl5m1/ventilator).  The software and hardware are currently the same with the exceptions below:
+## Face Protection
 
-A PAPR should have protection of the mouth and nose, so a [full face CPAP mask](https://www.amazon.com/Resmed-AirFit-Frame-System-Cushion/dp/B07C9MR5RS/ref=sr_1_1_sspa?crid=1WRWI7KLVQA3N&dchild=1&keywords=airfit+f20&qid=1584668231&sprefix=airfit%2Caps%2C210&sr=8-1-spons&psc=1&smid=A259WN8J4HIVH5&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExVFpXTlQ2OTgyQzhNJmVuY3J5cHRlZElkPUEwMzQwNzQ2M0lNRTlWUlhRVFhCTiZlbmNyeXB0ZWRBZElkPUEwODAyMjIyODUzVUEzMzZWSzZPJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==) is one solution.  It also needs protection of the eyes, and swimming googles are one way to do that with an airtight seal.  I use prescription glasses so I ordered a pair of [prescription swimming goggles](https://www.amazon.com/gp/product/B019O6KTS8/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1). A [face shield](https://www.amazon.com/gp/product/B007JZ1QQQ/ref=ppx_yo_dt_b_search_asin_image?ie=UTF8&psc=1) is highly advised to improve protection against liquids.  All the equipment can be placed in a backpack to make everything mobile.
+A PAPR should have protection of the mouth and nose, so a [full face CPAP mask](https://www.amazon.com/Resmed-AirFit-Frame-System-Cushion/dp/B07C9MR5RS/ref=sr_1_1_sspa?crid=1WRWI7KLVQA3N&dchild=1&keywords=airfit+f20&qid=1584668231&sprefix=airfit%2Caps%2C210&sr=8-1-spons&psc=1&smid=A259WN8J4HIVH5&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExVFpXTlQ2OTgyQzhNJmVuY3J5cHRlZElkPUEwMzQwNzQ2M0lNRTlWUlhRVFhCTiZlbmNyeXB0ZWRBZElkPUEwODAyMjIyODUzVUEzMzZWSzZPJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==) is one solution.  It also requires protection of the eyes.  Swimming googles are an option that provide an airtight seal.  I use prescription glasses so I ordered a pair of [prescription swimming goggles](https://www.amazon.com/gp/product/B019O6KTS8/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1). To protect against projectile liquids, a [face shield](https://www.amazon.com/gp/product/B007JZ1QQQ/ref=ppx_yo_dt_b_search_asin_image?ie=UTF8&psc=1) is highly advised.  The pump, filter, and battery can be placed into a backpack to make the unit mobile.
 
 ![PAPR facemask](https://github.com/jcl5m1/ventilator/blob/master/images/wearing%20papr%20backpack%201.jpg?raw=true) ![PAPR backpack](https://github.com/jcl5m1/ventilator/blob/master/images/wearing%20papr%20backpack%202.jpg?raw=true)
 
@@ -12,7 +13,9 @@ A PAPR should have protection of the mouth and nose, so a [full face CPAP mask](
 
 ![hood](https://m.media-amazon.com/images/I/71qbP11ifaL._AC_UL320_ML3_.jpg)
 
-This also requires attaching an appropriate level air filter to the blower intake.  
+## Filter adapters
+
+To filter the ambient air, requires attaching a filter to the pump intake.
 
 This is an adapter plate for a [NATO 40mm gas mask filter cartridge](https://www.amazon.com/MIRA-Cartridge-Respiratory-Protection-Filter/dp/B07L38TYSF/ref=sr_1_2?keywords=40mm+gas+mask+filters&qid=1584418565&sr=8-2).  These filters are available with [CBRN](https://en.wikipedia.org/wiki/CBRN_defense) ratings which are needed for viral and bacterial defense similar to those [approved by the CDC/NIOSH](https://www.cdc.gov/niosh/npptl/standardsdev/cbrn/papr/default.html). Download [[3D model]](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/NATO_40mm_adapter.stl) [[Fusion 360 link]](https://a360.co/3914gXs)
 
@@ -21,3 +24,11 @@ This is an adapter plate for a [NATO 40mm gas mask filter cartridge](https://www
 This is an adapter plate for a [3M P100 or N95 face mask filter cartridge](https://www.amazon.com/3M-50051138464658-Cartridge-Filter-Organic/dp/B07571LR2K/ref=sr_1_2?crid=36AKE548EW15U&keywords=3m+p100+cartridge&qid=1584418326&sprefix=3m+p100+cartrige%2Caps%2C202&sr=8-2). Download [[3D model]](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/3M_filter_adapter.stl) [[Fusion 360 link]](https://a360.co/2QnQQOU)
 
 ![3M Apart](https://github.com/jcl5m1/ventilator/blob/master/images/3m_apart.jpg?raw=true) ![3M attached](https://github.com/jcl5m1/ventilator/blob/master/images/3m_attached.jpg?raw=true)
+
+## The Wrapping
+
+Attaching the filter adapter to the blower easily in a way the minimizes air leakage is a bit tricky.  An approach I found that seems decent is a step I call "the wrapping".  First, use a liberal amount of hot glue around the outside rim of the blower intake (left).  Make sure not to get glue into blower, otherwise it will jam the blower. You press the adapter down, it will create an airtight seal between the blower and the adapter.  Check to make sure glue hasn't been squeezed into the blower intake.  Use a tool to scrape out excess glue.  Then take a roll of electrical tape, and begin wrapping tape around the entire pump crossing over the rim of the adapter (middle).  Use a crossing pattern as if you are wrapping a ball of twine, covering gaps and openings as you go.  The goal is to try to create an airtight seal around the entire device with the exception of the blower output and the wires. Keep the electrical tape tight, and it will conform and stretch, creating good seal.  Don't be shy with the tape. Keep going until you've pass over most areas twice.  In the end you should have a reasonably air tight ball (right).
+
+![glue](https://github.com/jcl5m1/ventilator/blob/master/images/hotglue.jpg?raw=true) ![wrapping](https://github.com/jcl5m1/ventilator/blob/master/images/wrapping.jpg?raw=true) ![wrapped](https://github.com/jcl5m1/ventilator/blob/master/images/wrapped.jpg?raw=true)
+
+Now you can attach the filter, the battery, and put it into a backpack.

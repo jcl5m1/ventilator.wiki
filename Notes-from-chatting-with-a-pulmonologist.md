@@ -1,4 +1,4 @@
-Updated 2020/03/20
+Last updated 2020/03/20
 
 On 2020/03/18, I was able to spend a couple of hours talking to a pulmonologist to better understand the critical functions, and concerns in operating a full featured ventilator.  Here are my summary notes and my non-expert interpretation of the discussion. This is not direct medical advice. I welcome additional expert opinions.
 

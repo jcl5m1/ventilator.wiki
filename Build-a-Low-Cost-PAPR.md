@@ -38,9 +38,11 @@ Use some hot glue around the outside rim of the blower intake.  I would first re
 
 ![glue](https://github.com/jcl5m1/ventilator/blob/master/images/hotglue2.jpg?raw=true) 
 
-At this point, before you do anything else, I would highly recommend testing the blower and Arduino to make sure everything still powers up correctly.  Check you that didn't short out any wires or break anything so far.  Debugging issues afterwards may be very difficult.  Now that you've tried it once and seen how everything will fit together and verified it still works ... pull it apart and do it again with more glue to ensure good air right seal will be formed.  Pulling it apart again after this may be difficult.
+At this point, before you do anything else, I would highly recommend testing the blower and Arduino to make sure everything still powers up correctly.  Check that you didn't short out any wires or break anything so far.  Debugging issues afterwards may be very difficult.
 
-Now take a new-ish roll of electrical tape and begin wrapping tape around the entire pump in one long continuous strip as if you a rolling a ball of twine.  Use a crossing pattern going over the bottom of the pump and the rim of the adapter.  Try to cover every gap and opening as you go.  The goal is to try to create an airtight seal around the entire device with the exception of the blower output and the wires. Keep the electrical tape taught as you go. It will stretch and conform creating decent air seal.
+Now that you've tried it once, seen how everything will fit together, and verified it still works ... pull it apart and do it again with more glue to ensure good air right seal will be formed.  Pulling it apart again after this may be difficult.
+
+Now take a new-ish roll of electrical tape and begin wrapping tape around the entire pump in one long continuous strip as if you are rolling a ball of twine.  Use a crossing pattern going over the bottom of the pump and the rim of the adapter.  Try to cover every gap and opening as you go.  The goal is to try to create an airtight seal around the entire device with the exception of the blower output and the wires. Keep the electrical tape taught as you go. It will stretch and conform creating decent air seal.
 
 ![wrapping](https://github.com/jcl5m1/ventilator/blob/master/images/wrapping.jpg?raw=true)
 

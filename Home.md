@@ -9,6 +9,8 @@ Check out the links to the right ---------->
 
 #### Updates:
 
+2020-03-21-2PM PST: created section for downloadable 3D printable parts.
+
 2020-03-21-12PM PST: added some comments/references about alternative filter materials.
 
 2020-03-20-12AM PST: added more detail to PAPR write up, and stronger guidance toward PAPRs.

@@ -1,11 +1,11 @@
 This attempts to contain links to high value 3D printable parts available on the internet.
 
-TODO/Request for help - 3D models that seem useful:
+## TODO/Request for help - 3D models that seem useful:
  * [inline HEPA filter adapter](https://www.directhomemedical.com/cart/merchant.mvc?Screen=PROD&Product_Code=1-H1605-inline-bacterial-viral-cpap-filters&Store_Code=DHM&gclid=Cj0KCQjw9tbzBRDVARIsAMBplx-Mp6esnfO_cnTfH_MBhUhaZJEnNEy5idMTZcfKylCWtdMPdlYJbPQaAmZ9EALw_wcB)
  * [ventilator splitter - preferably with check values](https://www.youtube.com/watch?v=NER2h9STy7Q)
 
 
-3D Printable face shield from Prusa Research - [Download Link](https://www.prusaprinters.org/prints/25857-prusa-protective-face-shield-rc2)
+# 3D Printable face shield from Prusa Research - [Download Link](https://www.prusaprinters.org/prints/25857-prusa-protective-face-shield-rc2)
 ![FaceGaurd](https://media.prusaprinters.org/thumbs/cover/1200x630/media/prints/25857/images/261613_7194822b-d479-4c81-b71a-1308a86ca866/stit_bij.jpg)
 
 (more to come).

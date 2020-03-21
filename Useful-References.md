@@ -47,3 +47,6 @@ A [Facebook group](https://www.facebook.com/groups/670932227050506/) was setup t
 
 ## Ventilator Design Competitions
 [Code Life Ventilator Challenge](https://www.agorize.com/en/challenges/code-life-challenge) (Canada)
+
+[Emerging Marketing Ventilation](
+https://medium.com/frontier-technology-livestreaming/frontier-tech-4-covid-action-emerging-market-ventilation-systems-9c818cb46189) (UK)

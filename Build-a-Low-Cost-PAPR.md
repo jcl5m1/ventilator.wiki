@@ -14,6 +14,7 @@ For details on the base build, [see the main page](https://github.com/jcl5m1/ven
  * A 3D model for an [inline air filter](https://www.directhomemedical.com/cart/merchant.mvc?Screen=PROD&Product_Code=1-H1605-inline-bacterial-viral-cpap-filters&Store_Code=DHM&gclid=EAIaIQobChMIo-G35omi6AIVSrzACh29hwv3EAQYASABEgK9FPD_BwE) with link to common filter supply [such as this](https://www.amazon.com/3M-Particulate-Filter-Organic-Filters/dp/B079X5C3QP/ref=sr_1_2?keywords=p100+air+filter&qid=1584469511&sr=8-2)  to put the filtration AFTER the pump.  
  * Test [other filtration material](https://smartairfilters.com/en/blog/best-materials-make-diy-face-mask-virus/) when CBRN or N95 filters is not available.  One untested suggestion are AC HEPA rated filter materials.
  *  Test with a [simple inflator pump](https://www.amazon.com/gp/product/B013UQ0T2Y/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) and achieve the same pressure control.
+ * audible low battery warning or flow problem
 
 ## Face Protection
 

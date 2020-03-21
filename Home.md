@@ -9,6 +9,8 @@ Check out the links to the right ---------->
 
 #### Updates:
 
+2020-03-21-3PM PST: added requirements from [Code Life Ventilator Challenge - Montreal General Hospital Foundation](https://www.agorize.com/en/challenges/code-life-challenge/pages/guidelines?lang=en)
+
 2020-03-21-2PM PST: created section for downloadable 3D printable parts.
 
 2020-03-21-12PM PST: added some comments/references about alternative filter materials.

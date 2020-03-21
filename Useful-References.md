@@ -41,6 +41,8 @@ Journal article about treating ARDS (2017): https://www.nejm.org/doi/full/10.105
 
 ## Respirator/Filter Alternatives:
 
+[Making your own Resusable Elastomeric Respirator](https://www.youtube.com/watch?v=Es_iY5WJdmI&feature=youtu.be), Boston Children's Hosptial
+
 [CDC COVID-19 Crisis/Alternate Strategies Guidance] (https://www.cdc.gov/coronavirus/2019-ncov/hcp/respirators-strategy/crisis-alternate-strategies.html)
 
 [Performance of cloth and common fabric materials] (https://www.ncbi.nlm.nih.gov/pubmed/20584862)

@@ -8,6 +8,10 @@ As an indicator of the urgency and lack of PPE, [CDC Crisis/Alternate Strategies
 
 For details on the base build, [see the main page](https://github.com/jcl5m1/ventilator).  The software and hardware are currently the same with the exceptions below.  A [12V/142Wh battery](https://www.amazon.com/gp/product/B07H8F5HYJ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) should be able run this pump for about 24 hours at low speed.  Minimum flow rate measurement is TBD.
 
+## ToDo's (aka things I could use help with)
+ * 3D printable inline filter adapter to put the filtration AFTER the pump.  
+ * Other tested sources of filtration when CBRN or N95 filters is not available.  One untested suggestion are AC HEPA rated filter materials.
+
 ## Face Protection
 
 A PAPR should have protection of the mouth and nose, so a [full face CPAP mask](https://www.amazon.com/Resmed-AirFit-Frame-System-Cushion/dp/B07C9MR5RS/ref=sr_1_1_sspa?crid=1WRWI7KLVQA3N&dchild=1&keywords=airfit+f20&qid=1584668231&sprefix=airfit%2Caps%2C210&sr=8-1-spons&psc=1&smid=A259WN8J4HIVH5&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExVFpXTlQ2OTgyQzhNJmVuY3J5cHRlZElkPUEwMzQwNzQ2M0lNRTlWUlhRVFhCTiZlbmNyeXB0ZWRBZElkPUEwODAyMjIyODUzVUEzMzZWSzZPJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==) is one solution.  It also requires protection of the eyes.  Swimming googles are an option that provide an airtight seal.  I use prescription glasses so I ordered a pair of [prescription swimming goggles](https://www.amazon.com/gp/product/B019O6KTS8/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1). To protect against projectile liquids, a [face shield](https://www.amazon.com/gp/product/B007JZ1QQQ/ref=ppx_yo_dt_b_search_asin_image?ie=UTF8&psc=1) is highly advised. Here is a [3D printable face shield](http://makernexuswiki.com/index.php?title=3D_printed_face_shields). The pump, filter, and battery can be placed into a backpack to make a mobile unit.
@@ -20,8 +24,13 @@ A PAPR should have protection of the mouth and nose, so a [full face CPAP mask](
 
 ## Filter adapters
 
-To filter the ambient air, it requires attaching a filter to the pump intake.
+To avoid blowing contaminated air into the airway, requires adding a filter.  
 
+NOTE: The original design puts the filter, before the pump.  Due to air leakage, this runs the risks of pulling contaminated air into the airway.  It would better to put the filter AFTER the pump, using something like below.  See ToDo about requests for help.
+
+![inline filter](https://www.directhomemedical.com/cart/graphics/00000001/1-H1605-inline-bacterial-viral-cpap-filters.jpg)
+
+These are adapters plates for a filter before the pump (which is less preferred):
 This is an adapter plate for a [NATO 40mm gas mask filter cartridge](https://www.amazon.com/MIRA-Cartridge-Respiratory-Protection-Filter/dp/B07L38TYSF/ref=sr_1_2?keywords=40mm+gas+mask+filters&qid=1584418565&sr=8-2).  These filters are available with [CBRN](https://en.wikipedia.org/wiki/CBRN_defense) ratings which are needed for viral and bacterial defense similar to those [approved by the CDC/NIOSH](https://www.cdc.gov/niosh/npptl/standardsdev/cbrn/papr/default.html). A 38mm rubber washer can help improve the air seal. Download [[3D model]](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/NATO_40mm_adapter.stl) [[Fusion 360 link]](https://a360.co/3914gXs)
 
 ![NATO Apart](https://github.com/jcl5m1/ventilator/blob/master/images/NATO_apart.jpg?raw=true) ![NATO attached](https://github.com/jcl5m1/ventilator/blob/master/images/NATO_attached.jpg?raw=true)

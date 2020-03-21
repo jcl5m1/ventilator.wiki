@@ -4,7 +4,7 @@ Last updated 2020/03/20
 
 Building a DIY ventilator is fairly controversial and carries a high risk to yourself, the patient, and others around you.  However, a safe reasonable [Powered Air Purifying Respirator (PAPR)](https://en.wikipedia.org/wiki/Powered_air-purifying_respirator) can be created using the same off the shelf parts.   PAPRs are effective pieces of Personal Protective Equipment (PPE) that could be helpful to caregivers and will also be in extremely short supply. You may be able to save many more lives by building a PAPR that protects a caregiver than a mediocre ventilator for one patient.
 
-As an indicator of the urgency and lack of PPE, [CDC Crisis/Alternate Strategies](https://www.cdc.gov/coronavirus/2019-ncov/hcp/respirators-strategy/crisis-alternate-strategies.html) guidance includes a reference to research on the [effectiveness of sweatshirts, T-shirts, towels, scarves as respirators](https://www.ncbi.nlm.nih.gov/pubmed/20584862).  PAPRs are regulated by [National Institute for Occupational Safety and Health (NIOSH)](https://www.ncbi.nlm.nih.gov/books/NBK294223/) rather than the FDA and seem much easier to realistically achieve test requirements by a DIY community.
+As an indicator of the urgency and lack of PPE, [CDC Crisis/Alternate Strategies](https://www.cdc.gov/coronavirus/2019-ncov/hcp/respirators-strategy/crisis-alternate-strategies.html) guidance includes a reference to research on the [effectiveness of sweatshirts, T-shirts, towels, scarves as respirators](https://www.ncbi.nlm.nih.gov/pubmed/20584862).  PAPRs are regulated by [National Institute for Occupational Safety and Health (NIOSH)](https://www.ncbi.nlm.nih.gov/books/NBK294223/) rather than the FDA and therefore seem much easier to realistically achieve test requirements by a DIY community.
 
 For details on the base build, [see the main page](https://github.com/jcl5m1/ventilator).  The software and hardware are currently the same with the exceptions below.  A [12V/142Wh battery](https://www.amazon.com/gp/product/B07H8F5HYJ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) should be able run this pump for about 24 hours at low speed.  Minimum flow rate measurement is TBD.
 
@@ -14,13 +14,13 @@ A PAPR should have protection of the mouth and nose, so a [full face CPAP mask](
 
 ![PAPR facemask](https://github.com/jcl5m1/ventilator/blob/master/images/wearing%20papr%20backpack%201.jpg?raw=true) ![PAPR backpack](https://github.com/jcl5m1/ventilator/blob/master/images/wearing%20papr%20backpack%202.jpg?raw=true)
 
- A [full hood](https://www.amazon.com/North-Primair-Assembly-Tyvek-Pa111/dp/B00197MSXU/ref=sr_1_5?dchild=1&keywords=papr+hood&qid=1584669760&sr=8-5) is likely better than the above setup since it will be safer to clean without run off getting into your mouth and eyes as you take it off.  All the cracks and crannies around the mask and goggles could trap droplets of virus.  I don't happen to have a hood since buying one now would compete for the same supplies that healthcare workers need.
+ A [full hood](https://www.amazon.com/North-Primair-Assembly-Tyvek-Pa111/dp/B00197MSXU/ref=sr_1_5?dchild=1&keywords=papr+hood&qid=1584669760&sr=8-5) is likely better than the above setup since it will be safer to clean without runoff getting into your mouth and eyes as you take it off.  All the cracks and crannies around the mask and goggles could trap droplets of virus.  I don't happen to have a hood since buying one now would compete for the same supplies that healthcare workers need.
 
 ![hood](https://m.media-amazon.com/images/I/71qbP11ifaL._AC_UL320_ML3_.jpg)
 
 ## Filter adapters
 
-To filter the ambient air, requires attaching a filter to the pump intake.
+To filter the ambient air, it requires attaching a filter to the pump intake.
 
 This is an adapter plate for a [NATO 40mm gas mask filter cartridge](https://www.amazon.com/MIRA-Cartridge-Respiratory-Protection-Filter/dp/B07L38TYSF/ref=sr_1_2?keywords=40mm+gas+mask+filters&qid=1584418565&sr=8-2).  These filters are available with [CBRN](https://en.wikipedia.org/wiki/CBRN_defense) ratings which are needed for viral and bacterial defense similar to those [approved by the CDC/NIOSH](https://www.cdc.gov/niosh/npptl/standardsdev/cbrn/papr/default.html). A 38mm rubber washer can help improve the air seal. Download [[3D model]](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/NATO_40mm_adapter.stl) [[Fusion 360 link]](https://a360.co/3914gXs)
 
@@ -32,7 +32,7 @@ This is an adapter plate for a [3M P100 or N95 face mask filter cartridge](https
 
 ## The Wrapping
 
-Attaching the filter adapter to the blower easily in a way the minimizes air leakage is a bit tricky.  An approach I found that seems decent is what I call "the Wrapping".  Bundle the ESC and the Arduino around the intake of the blower and secure with a few pieces of electrical tape. You will be squeezing the electronics between the blower and the adapter.  So, spread things out and don't overlap parts. The Arduino Nano has a reset button.  Make sure that there will enough clearance when the adapter is pressed on that the button will not be pressed down keeping the board in reset state.
+Attaching the filter adapter to the blower easily in a way that minimizes air leakage is a bit tricky.  An approach I found that seems decent is what I call "the Wrapping".  Bundle the ESC and the Arduino around the intake of the blower; secure the bundle with a few pieces of electrical tape. Since you will be squeezing the electronics between the blower and the adapter, spread things out and don't overlap parts. The Arduino Nano has a reset button.  Make sure there will be enough clearance when the adapter is pressed on such that the button will not be pressed down keeping the board in a reset state.
 
 Use some hot glue around the outside rim of the blower intake.  I would first recommend using a just little hot glue to practice first.  Make sure not to get glue into the blower, otherwise it will jam the blower. Press the adapter plate down on the blower aligning the intake port and the circular opening on the adapter. The hotglue will create an airtight seal between the blower and the adapter.  Check to make sure glue hasn't been squeezed into the blower intake.  Use a tool to scrape out excess glue that may have squeezed into the intake area.  
 

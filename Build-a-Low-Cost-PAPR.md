@@ -1,4 +1,6 @@
-Last updated 2020/03/20
+Last updated 2020/03/21
+
+NOTE: This is currently an independent project not affiliated with any commercial institution.
 
 ![backpack](https://github.com/jcl5m1/ventilator/blob/master/images/PAPR_backpack%202.jpg?raw=true)
 

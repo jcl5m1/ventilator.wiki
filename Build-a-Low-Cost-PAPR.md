@@ -44,7 +44,7 @@ Now take a new-ish roll of electrical tape and begin wrapping tape around the en
 
 ![wrapping](https://github.com/jcl5m1/ventilator/blob/master/images/wrapping.jpg?raw=true)
 
-Don't be shy with the tape.  I use about half of a new roll of electrical tape to make sure I covered any gaps.  Keep going until you've can't see any gaps/holes.  In the end you should have a reasonably air tight pack.  You can put your finger over the intake port and blow into the output port to get a sense of how well you did.  You should be difficult to blow as you hear air hiss from small leaks.  The easier it is to blow, the more unfiltered air could get into the pump.
+Don't be shy with the tape.  I use about half of a new roll of electrical tape to make sure I covered any gaps.  Keep going until you've can't see any gaps/holes.  In the end you should have a reasonably air tight pack.  You can put your finger over the intake port and blow into the output port to get a sense of how well you did.  It should be difficult to blow as you hear air hiss from small leaks.  The easier it is to blow, the more unfiltered air could get into the pump.  If  you feel no resistance to blowing, you should continue wrapping more tape.
 
 ![wrapped](https://github.com/jcl5m1/ventilator/blob/master/images/wrapped.jpg?raw=true)
 

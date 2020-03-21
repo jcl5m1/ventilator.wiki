@@ -1,7 +1,7 @@
 This attempts to contain links to high value 3D printable parts available on the internet.
 
 TODO/Request for help - 3D models that seem useful:
- * inline HEPA filter adapter - [https://www.directhomemedical.com/cart/merchant.mvc?Screen=PROD&Product_Code=1-H1605-inline-bacterial-viral-cpap-filters&Store_Code=DHM&gclid=Cj0KCQjw9tbzBRDVARIsAMBplx-Mp6esnfO_cnTfH_MBhUhaZJEnNEy5idMTZcfKylCWtdMPdlYJbPQaAmZ9EALw_wcB}
+ * [inline HEPA filter adapter] (https://www.directhomemedical.com/cart/merchant.mvc?Screen=PROD&Product_Code=1-H1605-inline-bacterial-viral-cpap-filters&Store_Code=DHM&gclid=Cj0KCQjw9tbzBRDVARIsAMBplx-Mp6esnfO_cnTfH_MBhUhaZJEnNEy5idMTZcfKylCWtdMPdlYJbPQaAmZ9EALw_wcB)
  * [ventilator splitter - preferably with check values](https://www.youtube.com/watch?v=NER2h9STy7Q)
 
 

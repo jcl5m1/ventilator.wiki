@@ -9,8 +9,9 @@ As an indicator of the urgency and lack of PPE, [CDC Crisis/Alternate Strategies
 For details on the base build, [see the main page](https://github.com/jcl5m1/ventilator).  The software and hardware are currently the same with the exceptions below.  A [12V/142Wh battery](https://www.amazon.com/gp/product/B07H8F5HYJ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) should be able run this pump for about 24 hours at low speed.  Minimum flow rate measurement is TBD.
 
 ## ToDo's (aka things I could use help with)
- * 3D printable inline filter adapter to put the filtration AFTER the pump.  
+ * A 3D model for an [inline air filter](https://www.directhomemedical.com/cart/merchant.mvc?Screen=PROD&Product_Code=1-H1605-inline-bacterial-viral-cpap-filters&Store_Code=DHM&gclid=EAIaIQobChMIo-G35omi6AIVSrzACh29hwv3EAQYASABEgK9FPD_BwE) with link to common filter supply [such as this](https://www.amazon.com/3M-Particulate-Filter-Organic-Filters/dp/B079X5C3QP/ref=sr_1_2?keywords=p100+air+filter&qid=1584469511&sr=8-2)  to put the filtration AFTER the pump.  
  * Other tested sources of filtration when CBRN or N95 filters is not available.  One untested suggestion are AC HEPA rated filter materials.
+ *  Test with a [simple inflator pump](https://www.amazon.com/gp/product/B013UQ0T2Y/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) and achieve the same pressure control.
 
 ## Face Protection
 

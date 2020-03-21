@@ -39,7 +39,14 @@ Journal article about treating ARDS (2017): https://www.nejm.org/doi/full/10.105
 
 [Ventilator Modes Explained! PEEP, CPAP, Pressure vs. Volume](https://www.youtube.com/watch?v=iP_jN1qAPtI)
 
-## [CDC COVID-19 Crisis/Alternate Strategies Guidance](https://www.cdc.gov/coronavirus/2019-ncov/hcp/respirators-strategy/crisis-alternate-strategies.html)
+## Respirator/Filter Alternatives:
+
+[CDC COVID-19 Crisis/Alternate Strategies Guidance] (https://www.cdc.gov/coronavirus/2019-ncov/hcp/respirators-strategy/crisis-alternate-strategies.html)
+
+[Performance of cloth and common fabric materials] (https://www.ncbi.nlm.nih.gov/pubmed/20584862)
+
+[Home materials for DIY masks](https://smartairfilters.com/en/blog/best-materials-make-diy-face-mask-virus/)
+
 
 ## Open Source Medical Device Guide
 

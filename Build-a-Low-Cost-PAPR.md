@@ -6,7 +6,7 @@ NOTE: This is currently an independent project not affiliated with any commercia
 
 Building a DIY ventilator is fairly controversial and carries a high risk to yourself, the patient, and others around you.  However, a safe reasonable [Powered Air Purifying Respirator (PAPR)](https://en.wikipedia.org/wiki/Powered_air-purifying_respirator) can be created using the same off the shelf parts.   PAPRs are effective pieces of Personal Protective Equipment (PPE) that could be helpful to caregivers and will also be in extremely short supply. You may be able to save many more lives by building a PAPR that protects a caregiver than a mediocre ventilator for one patient.
 
-## Request for PPE, and PAPRs
+## Requests for PPE and PAPRs
 
 [Letter to Makers - Grete and Ian Porteus](https://docs.google.com/document/d/1hByzyVXLEkXx3vn3L7-LsOTyFmbpaXexzX3VFVKn9zw/mobilebasic?fbclid=IwAR2w9yUV2EuAcMRTSK1DV25y5kNLN3IaPYpnn2Jr8jXtBDJzx6ICx9fN9PA) Requesting PAPR hoods/designs (Seattle, WA)
 

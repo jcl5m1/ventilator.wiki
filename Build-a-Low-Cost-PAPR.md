@@ -6,7 +6,14 @@ NOTE: This is currently an independent project not affiliated with any commercia
 
 Building a DIY ventilator is fairly controversial and carries a high risk to yourself, the patient, and others around you.  However, a safe reasonable [Powered Air Purifying Respirator (PAPR)](https://en.wikipedia.org/wiki/Powered_air-purifying_respirator) can be created using the same off the shelf parts.   PAPRs are effective pieces of Personal Protective Equipment (PPE) that could be helpful to caregivers and will also be in extremely short supply. You may be able to save many more lives by building a PAPR that protects a caregiver than a mediocre ventilator for one patient.
 
-As an indicator of the urgency and lack of PPE, [CDC Crisis/Alternate Strategies](https://www.cdc.gov/coronavirus/2019-ncov/hcp/respirators-strategy/crisis-alternate-strategies.html) guidance includes a reference to research on the [effectiveness of sweatshirts, T-shirts, towels, scarves as respirators](https://www.ncbi.nlm.nih.gov/pubmed/20584862).  PAPRs are regulated by [National Institute for Occupational Safety and Health (NIOSH)](https://www.ncbi.nlm.nih.gov/books/NBK294223/) rather than the FDA and therefore seem much easier to realistically achieve test requirements by a DIY community.
+## Request for PPE, and PAPRs
+
+[Letter to Makers - Grete and Ian Porteus](https://docs.google.com/document/d/1hByzyVXLEkXx3vn3L7-LsOTyFmbpaXexzX3VFVKn9zw/mobilebasic?fbclid=IwAR2w9yUV2EuAcMRTSK1DV25y5kNLN3IaPYpnn2Jr8jXtBDJzx6ICx9fN9PA) (Seattle, WA)
+
+As another indicator of the urgency and lack of PPE, [CDC Crisis/Alternate Strategies](https://www.cdc.gov/coronavirus/2019-ncov/hcp/respirators-strategy/crisis-alternate-strategies.html) guidance includes a reference to research on the [effectiveness of sweatshirts, T-shirts, towels, scarves as respirators](https://www.ncbi.nlm.nih.gov/pubmed/20584862).  PAPRs are regulated by [National Institute for Occupational Safety and Health (NIOSH)](https://www.ncbi.nlm.nih.gov/books/NBK294223/) rather than the FDA and therefore seem much easier to realistically achieve test requirements by a DIY community.
+
+This is a video outlining the components as of 2020/03/21
+[![youtube video](https://i9.ytimg.com/vi/oS6GA83nbds/mqdefault.jpg?time=1584910219611&sqp=CPie3_MF&rs=AOn4CLCoi49j6WN7zQocN2E4bWq-4FKOtQ)](https://www.youtube.com/watch?v=oS6GA83nbds)
 
 For details on the base build, [see the main page](https://github.com/jcl5m1/ventilator).  The software and hardware are currently the same with the exceptions below.  A [12V/142Wh battery](https://www.amazon.com/gp/product/B07H8F5HYJ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) should be able run this pump for about 24 hours at low speed.  Minimum flow rate measurement is TBD.
 

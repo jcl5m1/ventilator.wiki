@@ -12,6 +12,8 @@ Building a DIY ventilator is fairly controversial and carries a high risk to you
 
 As another indicator of the urgency and lack of PPE, [CDC Crisis/Alternate Strategies](https://www.cdc.gov/coronavirus/2019-ncov/hcp/respirators-strategy/crisis-alternate-strategies.html) guidance includes a reference to research on the [effectiveness of sweatshirts, T-shirts, towels, scarves as respirators](https://www.ncbi.nlm.nih.gov/pubmed/20584862).  PAPRs are regulated by [National Institute for Occupational Safety and Health (NIOSH)](https://www.ncbi.nlm.nih.gov/books/NBK294223/) rather than the FDA and therefore seem much easier to realistically achieve test requirements by a DIY community.
 
+## Base Build
+
 Here is a Youtube video outlining the components as of 2020/03/21
 [![youtube video](https://i9.ytimg.com/vi/oS6GA83nbds/mqdefault.jpg?time=1584910219611&sqp=CPie3_MF&rs=AOn4CLCoi49j6WN7zQocN2E4bWq-4FKOtQ)](https://www.youtube.com/watch?v=oS6GA83nbds)
 

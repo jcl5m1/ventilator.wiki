@@ -23,7 +23,7 @@ Note: I've read anecdotal evidence that BiPAPs were helpful in Wuhan, but it was
 When using an endotracheal tube (ET) tube, you have a close system that can provide stronger guarantees around volume and pressure measurement.  It may be worth considering how a low cost system could interfaced with an ET tube.  However, it is incredibly uncomfortable without sedation and adds different risks. Question: It's not clear to me that, even in an emergency, when enough professional care is available to support intubation and sedation, that a certified ventilator will not be available?   A non-invasive interface like a mask is leaky.  This makes it harder to make accurate measures of volume that make it into the lungs..  But modern BiPAPs can make an estimate of leakage which in turn can give you an estimate of volume.   Volume is usually determined by flow * time.
  * TODO: understand how existing BiPAP machines estimate leakage.  What is precise enough?
  * TODO: low cost flow sensing
- * TODO: get feedback on the value of an ET interface, for a low-cost emergency ventilator. seems even more risky.
+ * TODO: get feedback on the value of an ET interface for a low-cost emergency ventilator. Seems more risky, and less likely to be considered.
 
 
 ## At a high level, the goal is to get enough air into the lungs to keep the patient alive without causing unnecessary stress on infected lung tissue.

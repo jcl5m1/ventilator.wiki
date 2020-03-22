@@ -8,7 +8,7 @@ Building a DIY ventilator is fairly controversial and carries a high risk to you
 
 ## Request for PPE, and PAPRs
 
-[Letter to Makers - Grete and Ian Porteus](https://docs.google.com/document/d/1hByzyVXLEkXx3vn3L7-LsOTyFmbpaXexzX3VFVKn9zw/mobilebasic?fbclid=IwAR2w9yUV2EuAcMRTSK1DV25y5kNLN3IaPYpnn2Jr8jXtBDJzx6ICx9fN9PA) Requesting PAPR hoods (Seattle, WA)
+[Letter to Makers - Grete and Ian Porteus](https://docs.google.com/document/d/1hByzyVXLEkXx3vn3L7-LsOTyFmbpaXexzX3VFVKn9zw/mobilebasic?fbclid=IwAR2w9yUV2EuAcMRTSK1DV25y5kNLN3IaPYpnn2Jr8jXtBDJzx6ICx9fN9PA) Requesting PAPR hoods/designs (Seattle, WA)
 
 As another indicator of the urgency and lack of PPE, [CDC Crisis/Alternate Strategies](https://www.cdc.gov/coronavirus/2019-ncov/hcp/respirators-strategy/crisis-alternate-strategies.html) guidance includes a reference to research on the [effectiveness of sweatshirts, T-shirts, towels, scarves as respirators](https://www.ncbi.nlm.nih.gov/pubmed/20584862).  PAPRs are regulated by [National Institute for Occupational Safety and Health (NIOSH)](https://www.ncbi.nlm.nih.gov/books/NBK294223/) rather than the FDA and therefore seem much easier to realistically achieve test requirements by a DIY community.
 

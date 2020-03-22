@@ -1,3 +1,41 @@
+## Ventilator Design Competitions
+[Code Life Ventilator Challenge](https://www.agorize.com/en/challenges/code-life-challenge) (Canada)
+
+[Gov.UK - Rapidly Manufactured Ventilator System](https://www.gov.uk/government/publications/coronavirus-covid-19-ventilator-supply-specification/rapidly-manufactured-ventilator-system-specification?fbclid=IwAR2IgOyENgHJTsLouIiikpuiwgwupdB8d8Aun2he8nzMPWGfhBVhaG_sMqo) (UK)
+
+[Emerging Marketing Ventilation](
+https://medium.com/frontier-technology-livestreaming/frontier-tech-4-covid-action-emerging-market-ventilation-systems-9c818cb46189) (UK)
+
+## Open Source Medical Device Guide
+
+A [Facebook group](https://www.facebook.com/groups/670932227050506/) was setup to discuss recommendations around open-source efforts in response to COVID-19.  Here is a [1.0 version of the doc they released](https://docs.google.com/document/d/1-71FJTmI1Q1kjSDLP0EegMERjg_0kk_7UfaRE4r66Mg/preview?fbclid=IwAR2YobcG36UfWAR7uxYT2OpAoppR_y4LoSjcHO_HjGsqN499BmlbWan2uY4#).  Most of the guidance so far is written in a way that assumes professional care is available.
+
+## Respirator/Filter Alternatives:
+
+[Making your own Resusable Elastomeric Respirator](https://www.youtube.com/watch?v=Es_iY5WJdmI&feature=youtu.be), Boston Children's Hosptial
+
+[CDC COVID-19 Crisis/Alternate Strategies Guidance] (https://www.cdc.gov/coronavirus/2019-ncov/hcp/respirators-strategy/crisis-alternate-strategies.html)
+
+[Performance of cloth and common fabric materials] (https://www.ncbi.nlm.nih.gov/pubmed/20584862)
+
+[Home materials for DIY masks](https://smartairfilters.com/en/blog/best-materials-make-diy-face-mask-virus/)
+
+## References from doctors specifically about ventilator technical requirements 
+
+### Specifically for COVID-19
+
+Tweets from Vamsi Aribindi, MD (March 13, 2020)  https://mobile.twitter.com/aribindi/status/1238629714069032961
+
+### Specifically for ARDS (which is associated with COVID-19)
+
+Journal article about treating ARDS (2017): https://www.nejm.org/doi/full/10.1056/NEJMra1608077
+
+## References about CPAP/BiPAP/PEEP ventilator modes
+[Lung Mechanics: PEEP,PEP,ACMV](https://www.youtube.com/watch?v=ScoSEeZJE08)
+
+[Ventilator Modes Explained! PEEP, CPAP, Pressure vs. Volume](https://www.youtube.com/watch?v=iP_jN1qAPtI)
+
+## Why
 ### Ventilator Shortage Analysis
 Here we will briefly summarize information on the supply and potential shortage.  Key numbers that will affect this:
 
@@ -22,42 +60,3 @@ References
 - [1] Text from my friend who is a doctor at Stanford, let's replace with citable sources if possible. "Estimated 46,000 vent beds across US with anticipated need of 200,000, maybe more if more severe than we know"
 - [2] Gavin Newsom press conference, March 15, 2020 (add link)
 - [3] https://www.ft.com/content/7ebb238c-67c7-11ea-a3c9-1fe6fedcca75
-
-
-## References from doctors specifically about ventilator technical requirements 
-
-### Specifically for COVID-19
-
-Tweets from Vamsi Aribindi, MD (March 13, 2020)  https://mobile.twitter.com/aribindi/status/1238629714069032961
-
-### Specifically for ARDS (which is associated with COVID-19)
-
-Journal article about treating ARDS (2017): https://www.nejm.org/doi/full/10.1056/NEJMra1608077
-
-## References about CPAP/BiPAP/PEEP ventilator modes
-[Lung Mechanics: PEEP,PEP,ACMV](https://www.youtube.com/watch?v=ScoSEeZJE08)
-
-[Ventilator Modes Explained! PEEP, CPAP, Pressure vs. Volume](https://www.youtube.com/watch?v=iP_jN1qAPtI)
-
-## Respirator/Filter Alternatives:
-
-[Making your own Resusable Elastomeric Respirator](https://www.youtube.com/watch?v=Es_iY5WJdmI&feature=youtu.be), Boston Children's Hosptial
-
-[CDC COVID-19 Crisis/Alternate Strategies Guidance] (https://www.cdc.gov/coronavirus/2019-ncov/hcp/respirators-strategy/crisis-alternate-strategies.html)
-
-[Performance of cloth and common fabric materials] (https://www.ncbi.nlm.nih.gov/pubmed/20584862)
-
-[Home materials for DIY masks](https://smartairfilters.com/en/blog/best-materials-make-diy-face-mask-virus/)
-
-
-## Open Source Medical Device Guide
-
-A [Facebook group](https://www.facebook.com/groups/670932227050506/) was setup to discuss recommendations around open-source efforts in response to COVID-19.  Here is a [1.0 version of the doc they released](https://docs.google.com/document/d/1-71FJTmI1Q1kjSDLP0EegMERjg_0kk_7UfaRE4r66Mg/preview?fbclid=IwAR2YobcG36UfWAR7uxYT2OpAoppR_y4LoSjcHO_HjGsqN499BmlbWan2uY4#).  Most of the guidance so far is written in a way that assumes professional care is available.
-
-## Ventilator Design Competitions
-[Code Life Ventilator Challenge](https://www.agorize.com/en/challenges/code-life-challenge) (Canada)
-
-[Gov.UK - Rapidly Manufactured Ventilator System](https://www.gov.uk/government/publications/coronavirus-covid-19-ventilator-supply-specification/rapidly-manufactured-ventilator-system-specification?fbclid=IwAR2IgOyENgHJTsLouIiikpuiwgwupdB8d8Aun2he8nzMPWGfhBVhaG_sMqo) (UK)
-
-[Emerging Marketing Ventilation](
-https://medium.com/frontier-technology-livestreaming/frontier-tech-4-covid-action-emerging-market-ventilation-systems-9c818cb46189) (UK)

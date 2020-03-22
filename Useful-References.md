@@ -57,7 +57,7 @@ A [Facebook group](https://www.facebook.com/groups/670932227050506/) was setup t
 ## Ventilator Design Competitions
 [Code Life Ventilator Challenge](https://www.agorize.com/en/challenges/code-life-challenge) (Canada)
 
-[Gov.UK - Rapidly Manufactured Ventilator System](https://www.gov.uk/government/publications/coronavirus-covid-19-ventilator-supply-specification/rapidly-manufactured-ventilator-system-specification?fbclid=IwAR2IgOyENgHJTsLouIiikpuiwgwupdB8d8Aun2he8nzMPWGfhBVhaG_sMqo)
+[Gov.UK - Rapidly Manufactured Ventilator System](https://www.gov.uk/government/publications/coronavirus-covid-19-ventilator-supply-specification/rapidly-manufactured-ventilator-system-specification?fbclid=IwAR2IgOyENgHJTsLouIiikpuiwgwupdB8d8Aun2he8nzMPWGfhBVhaG_sMqo) (UK)
 
 [Emerging Marketing Ventilation](
 https://medium.com/frontier-technology-livestreaming/frontier-tech-4-covid-action-emerging-market-ventilation-systems-9c818cb46189) (UK)

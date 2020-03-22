@@ -18,7 +18,7 @@ In the event that ventilators are not available, and other hospital equipment th
 
 Note: I've read anecdotal evidence that BiPAPs were helpful in Wuhan, but it was not authoritative evidence to reference.
 
-## Clinical practitioners are used to having absolute pressure and tidal volume control.  Pressure only is okay in some cases, volume is preferred in other cases.  If possible, providing these would be the most compatible with existing practice.
+## Clinical practitioners are used to having absolute pressure and tidal volume control.  Pressure only is okay in some cases, volume is preferred in other cases.  If possible, providing these would be the most compatible with existing clinical practice.
 
 When using an endotracheal tube (ET) tube, you have a close system that can provide stronger guarantees around measurement.  NOTE: It may be worth considering how a low cost system could still be used with an ET tube, however it is incredible uncomfortable without sedation.  A non-invasive interface like a mask is leaky, and makes it harder to make accurate measures of volume that make it into the lungs due to leakage.  But modern BiPAPs can make an estimate of leakage which in turn can give you an estimate of volume.   Volume is usually determined by flow * time.
  * TODO: understand how existing BiPAP machines estimate leakage.

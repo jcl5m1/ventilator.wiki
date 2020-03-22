@@ -38,13 +38,19 @@ The left chart shows the loop created in a volume-pressure plot created by the i
 
 The blue cycle is a healthy individual. The red cycle is an unhealthy individual.  As you can see in the unhealthy condition, increasing pressure has diminishing returns on achieving more volume.  In the blue/healthy cycle, the target volume is reached with much less pressure and never flattens out.  The lung is able to reach target volume easily.  This plot is one of the main ways physicians can determine "how much is more pressure worth?", "how complaint/healthy is the lung tissue currently?", and "is the patient getting better or worse?".  The slopes of these curves are critical feedback to determine what is an appropriate volume and pressure ventilator setting.  It also changes over time as the patient's condition evolves. 
 
-As shown, these loop displays require absolute measurements of both volume and pressure which are difficult in a non-invasive BiPAP setup where there is leakage at the mask/mouth piece.  However, the goal is to get an indicator of lung compliance which is actually the ratio of L/cmh2o. This ratio is not an absolute measurement and may be achievable with clever low-cost sensing techniques comparing relative measurements avoiding costly calibration.  **TODO: think about how a reasonable proxy could be achieved cheaply/easily.  I could use help with ideas here.**
+As shown, these loop displays require absolute measurements of both volume and pressure which are difficult in a non-invasive BiPAP setup where there is leakage at the mask/mouth piece.  However, the goal is to get an indicator of lung compliance which is actually the ratio of L/cmh2o. This ratio is not an absolute measurement and may be achievable with clever low-cost sensing techniques comparing relative measurements avoiding costly calibration.  
 
 Initial setup of a ventilator often starts with testing an educated guess given the properties of a patient, watching how the patient's body responds - such as observing the chest rising or watching where the loop display curves flatten out.  Then the settings are then tweaked to "give it a little more" or "back it off a bit".  A simplified interface to bump the pressure up/down with feedback on lung compliance might be sufficient in an emergency situation.
+
+ * TODO: look into low-cost ways to estimate absolute tidal volume, or estimate with flow
+ * TODO: look into low-cost method of measuring pressure directly.
+ * TODO: get feedback if volume/pressure ratio is valuable and if that is easier to sense inexpensively.
 
 ## Alarms, Alarms, Alarms.  Alarms are important.  
 
 Highest priority: If the mask falls off/gets dislodged, sound an alarm.  Next highest priority: If the target pressure/volume/ratio is not getting reached, sound an alarm.  Nice to haves: if the patient is coughing excessively, sound and alarm.  If the patient's lung compliance is changing significantly, sound an alarm. Notifying either the patient or a caregiver that "something is wrong" is a high value feature. 
+
+ * TODO: implement alarms for out of target pressure/volume
 
 ## At lower pressures (~25cmh2o and below), intubation typically has more to do with the safety of others rather than a necessity for treatment to the patient.  When aerosolized virus is not a concern, such as isolation or an already "dirty" environment, masks and mouth pieces are likely okay.
 

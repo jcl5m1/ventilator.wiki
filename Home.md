@@ -9,6 +9,8 @@ Check out the links to the right ---------->
 
 #### Updates:
 
+2020-03-23-8am PST: added links to FDA guidance on emergency device use/modifications
+
 2020-03-21-3PM PST: added requirements from [Code Life Ventilator Challenge - Montreal General Hospital Foundation](https://www.agorize.com/en/challenges/code-life-challenge/pages/guidelines?lang=en)
 
 2020-03-21-2PM PST: created section for downloadable 3D printable parts.

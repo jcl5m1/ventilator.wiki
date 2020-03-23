@@ -6,6 +6,9 @@
 [Emerging Marketing Ventilation](
 https://medium.com/frontier-technology-livestreaming/frontier-tech-4-covid-action-emerging-market-ventilation-systems-9c818cb46189) (UK)
 
+## FDA Emergency Use Guidance
+[Enforcement Policy for Ventilators and Accessories and Other Respiratory Devices During the Coronavirus Disease 2019 (COVID-19) Public Health Emergency](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/enforcement-policy-ventilators-and-accessories-and-other-respiratory-devices-during-coronavirus)
+
 ## Open Source Medical Device Guide
 
 A [Facebook group](https://www.facebook.com/groups/670932227050506/) was setup to discuss recommendations around open-source efforts in response to COVID-19.  Here is a [1.0 version of the doc they released](https://docs.google.com/document/d/1-71FJTmI1Q1kjSDLP0EegMERjg_0kk_7UfaRE4r66Mg/preview?fbclid=IwAR2YobcG36UfWAR7uxYT2OpAoppR_y4LoSjcHO_HjGsqN499BmlbWan2uY4#).  Most of the guidance so far is written in a way that assumes professional care is available.

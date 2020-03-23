@@ -1,4 +1,4 @@
-Last updated 2020/03/20
+Last updated 2020/03/23
 
 I've been able to chat with a few pulmonologists at this point, and this is an aggregated set of notes about the critical functions, and concerns in operating a full featured ventilator.  Here are my summary notes and my non-expert interpretation of the discussion. This is not direct medical advice. I welcome additional expert opinions, and I get more information.  If you are a domain expert and are willing to advise, please post a comment on this thread collecting [professional insight](https://github.com/jcl5m1/ventilator/issues/16). I would happy to chat on the phone.  Thanks!
 
@@ -7,6 +7,9 @@ If professional care is available, you SHOULD NOT pursue using anything like thi
 
 ## Consider building a PAPR instead
 As an alternative to building a DIY ventilator, this exact device can also become a reasonable [low-cost Powered Air Purifying Respirator (PAPR)](https://github.com/jcl5m1/ventilator/wiki/Build-a-Low-Cost-PAPR) with filter adapter.  PAPRs are effective pieces of Personal Protective Equipment (PPE) that could be helpful to caregivers. PAPRs will also be in extremely short supply and are much less risky and less controversial than building a DIY Ventliator.  You may be able to save many more lives by building a PAPR that protects a caregiver than medicore ventilator for one patient.
+
+## FDA Emergency Use Guidance
+[Enforcement Policy for Ventilators and Accessories and Other Respiratory Devices During the Coronavirus Disease 2019 (COVID-19) Public Health Emergency](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/enforcement-policy-ventilators-and-accessories-and-other-respiratory-devices-during-coronavirus).  It is important to note the current modifications required for this project still fall outside these guidelines.  Additional improvements are needed.
 
 ## There are now published requirements from Medical/Government Request for Proposals:
  * [Code Life Ventilator Challenge - Montreal General Hospital Foundation](https://www.agorize.com/en/challenges/code-life-challenge/pages/guidelines?lang=en) (Canada)

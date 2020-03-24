@@ -36,6 +36,11 @@ A PAPR should have protection of the mouth and nose, so a [full face CPAP mask](
 
 ![hood](https://m.media-amazon.com/images/I/71qbP11ifaL._AC_UL320_ML3_.jpg)
 
+An interesting alternative to a face mask/shield or a hood is a full face scuba mask. I don't have one of these, so I can't test it.
+
+[![scuba](https://camo.githubusercontent.com/edc47717ceb622e68b54bf2b4c8811963ef0190e/68747470733a2f2f7777772e6973696e6e6f76612e69742f77702d636f6e74656e742f75706c6f6164732f323032302f30332f445343333134372d7363616c65642e6a7067)](https://www.isinnova.it/easy-covid19-eng/)
+
+
 ## Filter adapters
 
 To avoid blowing contaminated air into the airway, requires adding a filter.  

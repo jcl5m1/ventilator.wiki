@@ -1,5 +1,5 @@
-## National Hospital Requests for Donation
-[Request for donations spreadsheet](https://docs.google.com/spreadsheets/d/1txEanDkIrJ5GNfSk-zlXkTlB-bQPNRN_Y69qEwmdme8/htmlview?usp=drivesdk)
+## Requests for PPE Donation from Healthcare workers
+[GetusPPE](https://getusppe.org/)
 
 ## Ventilator Design Competitions
 [Code Life Ventilator Challenge](https://www.agorize.com/en/challenges/code-life-challenge) (Canada)

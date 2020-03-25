@@ -1,6 +1,10 @@
 ## Requests for PPE Donation from Healthcare workers
 [GetusPPE](https://getusppe.org/)
 
+## NIOSH N95 Testing procedure
+
+[NIOSH N99 Testing and measure proceure](https://www.cdc.gov/niosh/npptl/stps/pdfs/TEB-APR-STP-0058-508.pdf)
+
 ## Ventilator Design Competitions
 [Code Life Ventilator Challenge](https://www.agorize.com/en/challenges/code-life-challenge) (Canada)
 
@@ -12,9 +16,6 @@ https://medium.com/frontier-technology-livestreaming/frontier-tech-4-covid-actio
 ## FDA Emergency Use Guidance
 [Enforcement Policy for Ventilators and Accessories and Other Respiratory Devices During the Coronavirus Disease 2019 (COVID-19) Public Health Emergency](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/enforcement-policy-ventilators-and-accessories-and-other-respiratory-devices-during-coronavirus)
 
-## NIOSH N95 Testing procedure
-
-[NIOSH N99 Testing and measure proceure](https://www.cdc.gov/niosh/npptl/stps/pdfs/TEB-APR-STP-0058-508.pdf)
 
 ## Open Source Medical Device Guide
 

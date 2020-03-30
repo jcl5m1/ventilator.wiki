@@ -6,6 +6,7 @@ This attempts to contain links to high value 3D printable parts available on the
  * In Progress [BLDC Blower - Discussion](https://github.com/jcl5m1/ventilator/issues/8)
 
 ### NIH Approved 3D Printable Face Shield - [View Link](https://3dprint.nih.gov/discover/3dpx-013238?fbclid=IwAR1ukzjUIec6b_ws-W1E1rTnOMgOk-hRr_m69Rmf30oRx50T56M_CmpYHYU)
+![NIHApprovedFaceShield](https://github.com/jcl5m1/ventilator/blob/master/images/DtM-v3.png)
 
 ### 3D Printable face shield from Prusa Research - [Download Link](https://www.prusaprinters.org/prints/25857-prusa-protective-face-shield-rc2)
 ![FaceGaurd](https://media.prusaprinters.org/thumbs/cover/1200x630/media/prints/25857/images/261613_7194822b-d479-4c81-b71a-1308a86ca866/stit_bij.jpg)

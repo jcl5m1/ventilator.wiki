@@ -5,7 +5,7 @@ This attempts to contain links to high value 3D printable parts available on the
  * Create [ventilator splitter - preferably with check values](https://www.youtube.com/watch?v=NER2h9STy7Q)
  * In Progress [BLDC Blower - Discussion](https://github.com/jcl5m1/ventilator/issues/8)
 
-### NIH Approved 3D Printable Face Shield - [Learn more >](https://3dprint.nih.gov/discover/3dpx-013238?fbclid=IwAR1ukzjUIec6b_ws-W1E1rTnOMgOk-hRr_m69Rmf30oRx50T56M_CmpYHYU)
+### NIH Approved 3D Printable Items - [Learn more >](https://3dprint.nih.gov/collections/covid-19-response?fbclid=IwAR0-iInIgir4byKpyZtt2cmfW6rLQ8xw6DPrpEujTTiURohoOUuXsH4QiYo)
 ![NIHApprovedFaceShield](https://github.com/jcl5m1/ventilator/blob/master/images/DtM-v3.png)
 
 ### 3D Printable face shield from Prusa Research - [Learn more >](https://www.prusaprinters.org/prints/25857-prusa-protective-face-shield-rc2)

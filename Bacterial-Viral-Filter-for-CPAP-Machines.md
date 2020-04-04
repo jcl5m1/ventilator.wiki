@@ -8,11 +8,11 @@ Current development is happening in https://github.com/jcl5m1/ventilator/tree/cp
 
 **Reference photos:**
 
-![CPAP filter front view](images/CPAP-filter-front.jpg)
+![CPAP filter front view](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/images/CPAP-filter-front.jpg)
 ![Membrane](images/CPAP-filter-membrane.jpg)
-![CPAP filter cut open 1](images/CPAP-filter-open.jpg)
-![CPAP filter cut open 2](images/CPAP-filter-open-2.jpg)
-![Membrane dimensions](images/CPAP-membrane.jpg)
+![CPAP filter cut open 1](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/images/CPAP-filter-open.jpg)
+![CPAP filter cut open 2](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/images/CPAP-filter-open-2.jpg)
+![Membrane dimensions](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/images/CPAP-membrane.jpg)
 
 ## 3D Model
 
@@ -24,9 +24,9 @@ Current development is happening in https://github.com/jcl5m1/ventilator/tree/cp
 
 ### Solution #1
 The 3D-printed part that consists of 2 pieces. Parts have very small tollerances and are connected using mechanical lock to make it re-usable. Requires additional sealant for complete air-tightness.
-![3D printed CPAP filter](images/CPAP-3D-printed-filter.jpg)
-![3D printed CPAP filter connected to tubes](images/CPAP-3D-printed-filter-connected.jpg)
-![Membrane location inside 3D printed filter](images/CPAP-3D-printed-filter-opened.jpg)
+![3D printed CPAP filter](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/images/CPAP-3D-printed-filter.jpg)
+![3D printed CPAP filter connected to tubes](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/images/CPAP-3D-printed-filter-connected.jpg)
+![Membrane location inside 3D printed filter](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/images/CPAP-3D-printed-filter-opened.jpg)
 
 
 **Recommended print settings**

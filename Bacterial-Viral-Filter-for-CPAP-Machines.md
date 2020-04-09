@@ -23,7 +23,7 @@ Current development is happening in https://github.com/jcl5m1/ventilator/tree/cp
 
 
 ### Solution #1
-The 3D-printed part that consists of 2 pieces. Parts have very small tollerances and are connected using mechanical lock to make it re-usable. Requires additional sealant for complete air-tightness.
+The 3D-printed part that consists of 2 pieces. Parts have very small tolerances and are connected using mechanical lock to make it re-usable. Requires additional sealant for complete air-tightness.
 ![3D printed CPAP filter](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/images/CPAP-3D-printed-filter.jpg)
 ![3D printed CPAP filter connected to tubes](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/images/CPAP-3D-printed-filter-connected.jpg)
 ![Membrane location inside 3D printed filter](https://github.com/jcl5m1/ventilator/blob/master/3dmodels/images/CPAP-3D-printed-filter-opened.jpg)
@@ -32,8 +32,10 @@ The 3D-printed part that consists of 2 pieces. Parts have very small tollerances
 **Recommended print settings**
 - Infill rate: 70% or higher
 - Lower part to be printed from inlet upwards. Recommended to use 3mm brim for stability
-- Because of steep anges use higher print temperature to improve filament adhersion 
+- Because of steep angles use higher print temperature to improve filament adhesion 
 
 ### Solution #2
-*_Design in progress_*
-Monolitic part that has filter inserted during print process. Does not require extra sealant. Not reusable. Requires insertion of custom G-code after particular layer in order to manually insert filter in the model
+Monolithic part that has filter inserted during print process. Does not require extra sealant. Not reusable. 
+Requires editing the generated G-code to insert "Pause printing" instruction at the beginning of arbitrary layer between position Z46 and Z47
+Possible G-code instructions are "M0", "M1" or "M600" - please consult your firmware documentation for exact code
+

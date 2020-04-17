@@ -1,9 +1,9 @@
 ### We got a particle counter!
 We did some quick testing of materials.
 #### The setup:
-<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Setup.jpg" alt="The filter material testing setup." width="400"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Particle_Counter.jpg" alt="The filter material testing setup." width="400"/>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Setup.jpg" alt="The filter material testing setup." width="300"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Particle_Counter_CloseUp.jpg" alt="The filter material testing setup." width="300"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Zero_Count_Filter.jpg" alt="Zero count filter." width="300"/>
 
-### Caveat
+### Methodology & Caveats
 * We only tested each material once
 * We didn't have another particle counter to ensure the accuracy of this particular particle counter
 * The air quality in the room we were testing in was not stable. It was getting cleaner over night so we averaged the particles in the air before and after the material testing. (Johnny initially thought he needed to blow dirty air into the particle counter, however just counting particles in an open air seemed to give us enough sense of a material's filter efficacy.)

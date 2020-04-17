@@ -6,7 +6,7 @@ We did some quick testing of materials.
 ### Methodology & Caveats
 * We only tested each material once
 * We didn't have another particle counter to ensure the accuracy of this particular particle counter
-* The air quality in the room we were testing in was not stable. It was getting cleaner over night so we averaged the particles in the air before and after the material testing. (Johnny initially thought he needed to blow dirty air into the particle counter, however just counting particles in an open air seemed to give us enough sense of a material's filter efficacy.)
+* The air quality in the room we were testing in was not stable. It was getting cleaner over night so we averaged the particles in the air before and after the material testing.
 
 ### Context
 [OSHA states](http://blog.ohdusa.com/new-guidance-on-osha-1910.134):

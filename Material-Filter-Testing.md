@@ -1,7 +1,7 @@
 ### We got a particle counter!
 We did some quick testing of materials.
 #### The setup:
-<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Setup.jpg" alt="The filter material testing setup." width="300"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Particle_Counter_CloseUp.jpg" alt="The filter material testing setup." width="300"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Zero_Count_Filter.jpg" alt="Zero count filter." width="300"/>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Setup.jpg" alt="The filter material testing setup." width="200"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Particle_Counter_CloseUp.jpg" alt="The filter material testing setup." width="200"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Zero_Count_Filter.jpg" alt="Zero count filter." width="200"/>
 
 ### Methodology & Caveats
 * We only tested each material once

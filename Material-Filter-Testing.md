@@ -6,6 +6,7 @@ We our hands on a Fluke 985 Particle Counter, which is a re-branded version of t
 "Particles in a bio-aerosol are generally 0.3um to 100um in diameter.  However, the respirable size fraction of 1-10um is of primary concern." [reference](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7094991/) 
 
 #### The setup:
+href="https://raw.githubusercontent.com/jcl5m1/ventilator/master/images/layout.css" />
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Setup.jpg" alt="The filter material testing setup." width="235"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Particle_Counter_CloseUp.jpg" alt="The filter material testing setup." width="235"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Zero_Count_Filter.jpg" alt="Zero count filter." width="235"/>
 
 ### Methodology & Caveats

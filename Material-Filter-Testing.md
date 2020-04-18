@@ -15,7 +15,7 @@ We did some quick testing of materials.
 ### Here are our quick & dirty results
 Material is ordered by filtering efficacy in the table.
 
-![Filter Testing Table](https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Filter_Testing_Sheet_2.png?raw=true)
+![Filter Testing Table](https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Filter_Testing_Sheet_3.png?raw=true)
 
 #### Notes
 * According to [this source](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7094991/), it seems we care the most to filter out the 1-10 micro meter sized particles which the top 3 mask filters do well.

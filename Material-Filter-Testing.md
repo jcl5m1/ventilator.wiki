@@ -1,14 +1,18 @@
 # _Edit in progress_
 
 ### We got a particle counter!
-We did some quick testing of materials.
+We our hands on a Fluke 985 Particle Counter, which is a re-branded version of the MetOne HHPC+ Handheld Air particle counter used by hospitals and clean room to evaluate clean room performance.  It is a 6-channel filter that simultaneously measures particle detection of 0.3um, 0.5um, 1um, 2um, 5um, and 10um particles.
+
+"Particles in a bio-aerosol are generally 0.3um to 100um in diameter.  However, the respirable size fraction of 1-10um is of primary concern." [reference](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7094991/) 
+
 #### The setup:
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Setup.jpg" alt="The filter material testing setup." width="235"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Particle_Counter_CloseUp.jpg" alt="The filter material testing setup." width="235"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Zero_Count_Filter.jpg" alt="Zero count filter." width="235"/>
 
 ### Methodology & Caveats
-* We only tested each material once
-* We didn't have another particle counter to ensure the accuracy of this particular particle counter
-* **The air quality in the room we were testing in was not stable**. It was getting cleaner over night so we averaged the particles in the air before and after the material testing.
+* Each sample was gathers using  2 cycles of 2L measurements.  The meter reports Count/L for each of the 6 sizes.
+* The meter was last calibrated on 2016-06-24.  And the zero count filter was checked at the beginning of each session. We don't have the ability to re-calibrate the meter ourselves.
+* An ambient air measurement with no filter was taken before and after each material sample.  The average of the before and after samples are used as the baseline to compare the filter measurement.  The ambient air quality fluctuated during the process, and this was used to help normalize the readings. 
+* The inlet of the meter was covered the material sample, and secured with several turns of a rubber band, which held each sample tightly given the lip around the inlet adapter.
 
 ### Context
 [OSHA states](http://blog.ohdusa.com/new-guidance-on-osha-1910.134):

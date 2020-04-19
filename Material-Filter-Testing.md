@@ -25,10 +25,10 @@ We our hands on a Fluke 985 Particle Counter, which is a re-branded version of t
 * Where the numbers are negative means the material is dirty and worsened the air quality.
 * Every paper towel brand will surely perform differently. Unfortunately we no longer have the packaging of this particular paper towel.
 
-#### Materials in pictures
+### Materials in pictures
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Materials%20table.png?raw=true">
 
-#### Percentage Filtered
+### Percentage Filtered
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Percentage%20Filtered%20Sorted%20Table.png?raw=true">
 
 

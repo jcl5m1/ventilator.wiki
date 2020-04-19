@@ -29,10 +29,10 @@ We got a Fluke 985 Particle Counter, which is a re-branded version of the MetOne
 * A friend shared this source ([suayla.com](https://suayla.com/pages/suay-community-mask-coalition)) that mentions specific shop towel brands that can provide 87% particle filtration.
 
 ### Materials in pictures
-<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Materials%20table.png?raw=true">
+[<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Materials%20table.png?raw=true">](https://sites.google.com/view/material-filter-testing/home)
 
 ### Percentage Filtered
-<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Percentage%20Filtered%20Sorted%20Table.png?raw=true">
+[<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Percentage%20Filtered%20Sorted%20Table.png?raw=true">](https://sites.google.com/view/material-filter-testing/home)
 
 ### For complete details on the raw data, you can check [the interactive data set here](https://sites.google.com/view/material-filter-testing/home).
 

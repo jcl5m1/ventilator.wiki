@@ -1,5 +1,5 @@
 ### We got a particle counter!
-We got a Fluke 985 Particle Counter, which is a re-branded version of the [MetOne HHPC+ Handheld Air particle counter](https://www.beckman.com/air-particle-counters/met-one-hhpc-plus-series) used by hospitals and clean room to evaluate air quality.  It is a 6-channel filter that simultaneously measures particle concentration of 0.3um, 0.5um, 1um, 2um, 5um, and 10um particles. It can be used to estimate the filter performance of different materials used as PPE, as well as verify if the labeling on PPE is accurate (or not).  
+We got a Fluke 985 Particle Counter, which is a re-branded version of the [MetOne HHPC+ Handheld Air particle counter](https://www.beckman.com/air-particle-counters/met-one-hhpc-plus-series) used by hospitals and clean rooms to evaluate air quality.  It is a 6-channel filter that simultaneously measures particle concentration of 0.3um, 0.5um, 1um, 2um, 5um, and 10um particles. It can be used to estimate the filter performance of different materials used as PPE, as well as verify if the labeling on PPE is accurate (or not).  
 
 I wanted to test the quality of PPE that was being sold by suppliers on Alibaba to verify their performance.  Unfortunately, the sample that arrived so far performed far below the claimed KN95 rating.
 

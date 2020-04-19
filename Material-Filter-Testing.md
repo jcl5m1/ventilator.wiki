@@ -32,7 +32,7 @@ We got a Fluke 985 Particle Counter, which is a re-branded version of the MetOne
 ### Percentage Filtered
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Percentage%20Filtered%20Sorted%20Table.png?raw=true">
 
+### For the complete details on the raw data, you can check [the interactive data set here](https://sites.google.com/view/material-filter-testing/home).
+
 ### Next steps
 *Breathability through these fabric.* Measure pressure drop across fabric for which [this doc](https://drive.google.com/file/d/12y6092yW4hM2sZlAhjTFRb74jdhFQZoX/view) may have hints to give us ideas on how to measure that.
-
-### For more details on the raw data, you can check them out [here](https://sites.google.com/view/material-filter-testing/home).

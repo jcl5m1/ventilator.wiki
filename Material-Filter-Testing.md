@@ -6,6 +6,8 @@ We got a Fluke 985 Particle Counter, which is a re-branded version of the MetOne
 #### The setup:
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Setup.jpg" alt="The filter material testing setup." width="235"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Particle_Counter_CloseUp.jpg" alt="The filter material testing setup." width="235"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/zero_count_filter2.JPG?raw=true" alt="Zero count filter" width="235"/>
 
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/measuring%20paper%20towel%202%20layers.jpg?raw=true" alt="Zero count filter" width="470"/>
+
 ### Methodology & Caveats
 * Each sample was gathered using  2 cycles of 2L measurements.  The meter reports Count/L for each of the 6 sizes.
 * The meter was last calibrated on 2016-06-24.  And the zero count filter was checked at the beginning of each session. We don't have the ability to re-calibrate the meter ourselves.

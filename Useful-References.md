@@ -1,11 +1,11 @@
 ## Requests for PPE Donation from Healthcare workers
 [GetusPPE](https://getusppe.org/)
 
-## NIOSH N95/N99 Testing procedure
-
+## PPE Testing
 [NIOSH Testing and measure procedure](https://www.cdc.gov/niosh/npptl/stps/pdfs/TEB-APR-STP-0058-508.pdf)
 
-## PPE Testing results
+[Our own testing results](https://github.com/jcl5m1/ventilator/wiki/Material-Filter-Testing)
+
 [Testing of house hold items with a Fluke 985 Particle counter](https://docs.google.com/spreadsheets/d/16SIgPdJdP221bLpxJMMapArrpR4fTO-7-hvybXcncgM/edit?fbclid=IwAR30Bw9QZeQLyCY1yqW0hwQbXgoUSgHPJVpXh2UmnjLtMFLrjiIt900hoqs#gid=0) - Jason Tongbai [YT](https://www.youtube.com/channel/UCz_sen2HB86-zKeEXqlTEeQ) [FB](https://www.facebook.com/jason.tongbai)
 
 ## Ventilator Design Competitions

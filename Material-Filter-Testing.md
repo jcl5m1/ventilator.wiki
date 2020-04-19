@@ -1,5 +1,3 @@
-# _Edit in progress_
-
 ### We got a particle counter!
 We our hands on a Fluke 985 Particle Counter, which is a re-branded version of the MetOne HHPC+ Handheld Air particle counter used by hospitals and clean room to evaluate clean room performance.  It is a 6-channel filter that simultaneously measures particle detection of 0.3um, 0.5um, 1um, 2um, 5um, and 10um particles.
 
@@ -27,4 +25,4 @@ We our hands on a Fluke 985 Particle Counter, which is a re-branded version of t
 * Where the numbers are negative means the material is dirty and worsened the air quality.
 * Every paper towel brand will surely perform differently. Unfortunately we no longer have the packaging of this particular paper towel.
 
-### For more details on the raw data, you can check it out [here](https://sites.google.com/view/material-filter-testing/home).
+### For more details on the raw data, you can check them out [here](https://sites.google.com/view/material-filter-testing/home).

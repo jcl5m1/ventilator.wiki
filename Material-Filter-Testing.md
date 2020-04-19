@@ -1,7 +1,5 @@
 ### We got a particle counter!
-We got a Fluke 985 Particle Counter, which is a re-branded version of the MetOne HHPC+ Handheld Air particle counter used by hospitals and clean room to evaluate clean room performance.  It is a 6-channel filter that simultaneously measures particle detection of 0.3um, 0.5um, 1um, 2um, 5um, and 10um particles.
-
-"Particles in a bio-aerosol are generally 0.3um to 100um in diameter.  However, the respirable size fraction of 1-10um is of primary concern." [reference](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7094991/) 
+We got a Fluke 985 Particle Counter, which is a re-branded version of the [MetOne HHPC+ Handheld Air particle counter](https://www.beckman.com/air-particle-counters/met-one-hhpc-plus-series) used by hospitals and clean room to evaluate air quality.  It is a 6-channel filter that simultaneously measures particle detection of 0.3um, 0.5um, 1um, 2um, 5um, and 10um particles. It can be used to estimate the filter performance or different materials used as PPE, as well as verify if the labeling on PPE is accurate (or not).
 
 #### The setup:
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Setup.jpg" alt="The filter material testing setup." width="235"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Particle_Counter_CloseUp.jpg" alt="The filter material testing setup." width="235"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/zero_count_filter2.JPG?raw=true" alt="Zero count filter" width="235"/>

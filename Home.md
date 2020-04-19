@@ -9,6 +9,8 @@ Check out the links to the right ---------->
 
 #### Updates:
 
+2020-04-18-5pm PST: added wiki page to document filter testing.  Added link to Airbreak CPAP reprogramming
+
 2020-04-08-5pm PST: added link Jason Tongbai's testing of masks
 
 2020-03-35-8am PST: added link to NIOSH PPE Testing, and reference to full face scuba mask

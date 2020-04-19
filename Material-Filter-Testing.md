@@ -30,7 +30,7 @@ We got a Fluke 985 Particle Counter, which is a re-branded version of the [MetOn
 [<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Materials%20table.png?raw=true">](https://sites.google.com/view/material-filter-testing/home)
 
 ### Percentage Filtered
-[<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Percentage%20Filtered%20Sorted%20Table.png?raw=true">](https://sites.google.com/view/material-filter-testing/home)
+[<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Percentage%20Filtered%20Sorted%20Table_1.png?raw=true">](https://sites.google.com/view/material-filter-testing/home)
 
 ### For complete details on the raw data, you can check [the interactive data set here](https://sites.google.com/view/material-filter-testing/home).
 

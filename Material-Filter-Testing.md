@@ -24,12 +24,12 @@ We got a Fluke 985 Particle Counter, which is a re-branded version of the MetOne
 * According to [this source](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7094991/), it seems we care the most to filter out the 1-10 micro meter sized particles which the top 3 mask filters do well.
 * Where the numbers are negative means the material is dirty and worsened the air quality.
 * Every paper towel brand will surely perform differently. Unfortunately we no longer have the packaging of this particular paper towel.
+* A friend shared this source ([suayla.com](https://suayla.com/pages/suay-community-mask-coalition)) that mentions specific shop towel brands that can provide 87% particle filtration.
 
 ### Materials in pictures
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Materials%20table.png?raw=true">
 
 ### Percentage Filtered
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Percentage%20Filtered%20Sorted%20Table.png?raw=true">
-
 
 ### For more details on the raw data, you can check them out [here](https://sites.google.com/view/material-filter-testing/home).

@@ -3,6 +3,8 @@ We got a Fluke 985 Particle Counter, which is a re-branded version of the [MetOn
 
 I wanted to test the quality of PPE that was being sold by suppliers on Alibaba to verify their performance.  Unfortunately, the sample that arrived so far performed far below the claimed KN95 rating.
 
+Thanks to [Jason Tongbai](https://www.facebook.com/jason.tongbai) who started a similar effort a couple weeks prior.  Here are [his results](https://docs.google.com/spreadsheets/d/16SIgPdJdP221bLpxJMMapArrpR4fTO-7-hvybXcncgM/edit?fbclid=IwAR30Bw9QZeQLyCY1yqW0hwQbXgoUSgHPJVpXh2UmnjLtMFLrjiIt900hoqs#gid=0)
+
 #### The setup:
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Setup.jpg" alt="The filter material testing setup." width="235"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Particle_Counter_CloseUp.jpg" alt="The filter material testing setup." width="235"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/zero_count_filter2.JPG?raw=true" alt="Zero count filter" width="235"/>
 

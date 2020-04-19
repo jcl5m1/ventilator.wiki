@@ -22,13 +22,9 @@ We our hands on a Fluke 985 Particle Counter, which is a re-branded version of t
 
  <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/filter_chart_20200418.JPG?raw=true">
 
-Material is ordered by filtering efficacy in the table.
-
-![Filter Testing Table](https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Filter_Testing_Sheet_3.png?raw=true)
-
 #### Notes
 * According to [this source](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7094991/), it seems we care the most to filter out the 1-10 micro meter sized particles which the top 3 mask filters do well.
 * Where the numbers are negative means the material is dirty and worsened the air quality.
 * Every paper towel brand will surely perform differently. Unfortunately we no longer have the packaging of this particular paper towel.
 
-![Filter materials](https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/filter%20materials.png)
+### For more details on the raw data, you can check it out [https://sites.google.com/view/material-filter-testing/home](here).

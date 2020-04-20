@@ -5,16 +5,20 @@ I wanted to test the quality of PPE that was being sold by suppliers on Alibaba 
 
 Thanks to [Jason Tongbai](https://www.facebook.com/jason.tongbai) who started a similar effort a couple weeks prior.  Here are [his results](https://docs.google.com/spreadsheets/d/16SIgPdJdP221bLpxJMMapArrpR4fTO-7-hvybXcncgM/edit?fbclid=IwAR30Bw9QZeQLyCY1yqW0hwQbXgoUSgHPJVpXh2UmnjLtMFLrjiIt900hoqs#gid=0)
 
+**DISCLAIMER: WE are note testing professionals, and the method we use does not match any NIOSH, CDC, FDA, or medically approved procedure.  The are estimates of performance using the equipment we have access to.  We are sharing the results of tests we did with the samples we had.  The true protective performance of materials against infection is not something we can measure or claim. Additionally, a poor mask fit to a person's face allowing air to pass around the material will significantly degrade effectiveness.**
+
 #### The setup:
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Setup.jpg" alt="The filter material testing setup." width="235"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Particle_Counter_CloseUp.jpg" alt="The filter material testing setup." width="235"/> <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/zero_count_filter2.JPG?raw=true" alt="Zero count filter" width="235"/>
 
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/measuring%20paper%20towel%202%20layers.jpg?raw=true" alt="Zero count filter" width="470"/>
 
 ### Methodology & Caveats
+* We are not testing professionals. None of the methods or tools used here are certified by NIOSH, CDC, FDA, or any other authoritative agency. This is simply sharing the data we have collected with the tools, methods, and samples that we have at hand.
 * Each sample was gathered using  2 cycles of 2L measurements.  The meter reports Count/L for each of the 6 sizes.
 * The meter was last calibrated on 2016-06-24.  And the zero count filter was checked at the beginning of each session. We don't have the ability to re-calibrate the meter ourselves.
 * An ambient air measurement with no filter was taken before and after each material sample.  The average of the before and after samples are used as the baseline to compare the filter measurement.  The ambient air quality fluctuated during the process, and this was used to help normalize the readings. 
 * The inlet of the meter was covered with the material sample, and secured with several turns of a rubber band holding each sample tightly around the lip of the inlet adapter.
+
 
 ### Context
 [OSHA states](http://blog.ohdusa.com/new-guidance-on-osha-1910.134):

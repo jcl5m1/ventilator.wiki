@@ -39,3 +39,6 @@ Thanks to [Jason Tongbai](https://www.facebook.com/jason.tongbai) who started a 
 
 ### Next steps
 *Breathability through these fabric.* Measure pressure drop across fabric for which [this doc](https://drive.google.com/file/d/12y6092yW4hM2sZlAhjTFRb74jdhFQZoX/view) may have hints to give us ideas on how to measure that.
+
+### Other resources
+[SmartAirFilters.com](https://smartairfilters.com/en/blog/best-materials-make-diy-face-mask-virus/)

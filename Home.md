@@ -9,6 +9,8 @@ Check out the links to the right ---------->
 
 #### Updates:
 
+2020-04-22-2pm PST: check out our Material Filter Testing page.
+
 2020-04-18-5pm PST: added wiki page to document filter testing.  Added link to Airbreak CPAP reprogramming
 
 2020-04-08-5pm PST: added link Jason Tongbai's testing of masks

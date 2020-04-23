@@ -47,4 +47,4 @@ Thanks to [Jason Tongbai](https://www.facebook.com/jason.tongbai) who started a 
 ### Other resources
 [SmartAirFilters.com](https://smartairfilters.com/en/blog/best-diy-coronavirus-homemade-mask-material-covid/) · they made a great update on 4/21/2020.
 
-[HK Masks](https://diymask.site/)
+[HK Masks](https://diymask.site/) · with DIY mask pattern

@@ -24,9 +24,9 @@ Thanks to [Jason Tongbai](https://www.facebook.com/jason.tongbai) who started a 
 [OSHA states](http://blog.ohdusa.com/new-guidance-on-osha-1910.134):
 > N95 respirators provide the lowest level of acceptable protection against COVID-19. Therefore, OSHA now recommends that employers supply healthcare personnel who provide direct care to patients with known or suspected coronavirus with other respirators that provide higher protection than N95s. This includes N99 or N100 filtering facepieces, reusable elastomeric respirators with appropriate filters or cartridges, or powered air purifying respirators (PAPR).
 
-### Here is the summary table so far:
+### Results so far:
 
-[<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/filter_chart_20200418.JPG?raw=true">](https://sites.google.com/view/material-filter-testing/home)
+The results have been moved to a [site that links to the Google docs](https://sites.google.com/view/material-filter-testing/home), which updates dynamically as new materials are added.
 
 #### Notes
 * According to [this source](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7094991/), it seems we care the most to filter out the 1-10 micro meter sized particles which the top 3 mask filters do well.
@@ -39,7 +39,6 @@ Thanks to [Jason Tongbai](https://www.facebook.com/jason.tongbai) who started a 
 ### Percentage Filtered
 [<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Percentage%20Filtered%20Sorted%20Table_1.png?raw=true">](https://sites.google.com/view/material-filter-testing/home)
 
-### For complete details and the raw data, here is [the interactive data set](https://sites.google.com/view/material-filter-testing/home).
 
 ### Next steps
 *Breathability through these fabric.* Measure pressure drop across fabric for which [this doc](https://drive.google.com/file/d/12y6092yW4hM2sZlAhjTFRb74jdhFQZoX/view) may have hints to give us ideas on how to measure that.

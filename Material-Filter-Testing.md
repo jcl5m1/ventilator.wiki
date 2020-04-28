@@ -24,7 +24,7 @@ Thanks to [Jason Tongbai](https://www.facebook.com/jason.tongbai) who started a 
 [OSHA states](http://blog.ohdusa.com/new-guidance-on-osha-1910.134):
 > N95 respirators provide the lowest level of acceptable protection against COVID-19. Therefore, OSHA now recommends that employers supply healthcare personnel who provide direct care to patients with known or suspected coronavirus with other respirators that provide higher protection than N95s. This includes N99 or N100 filtering facepieces, reusable elastomeric respirators with appropriate filters or cartridges, or powered air purifying respirators (PAPR).
 
-### Results so far:
+## Results so far:  [Check Here](https://sites.google.com/view/material-filter-testing/home)
 
 The results have been moved to a [site that links to the Google docs](https://sites.google.com/view/material-filter-testing/home), which updates dynamically as new materials are added.
 

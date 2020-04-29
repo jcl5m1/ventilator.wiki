@@ -31,7 +31,6 @@ The results have been moved to a [site that links to the Google docs](https://si
 #### Notes
 * According to [this source](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7094991/), it seems we care the most to filter out the 1-10 micro meter sized particles which the top 3 mask filters do well.
 * Every paper towel brand will surely perform differently. Unfortunately we no longer have the packaging of this particular paper towel.
-* This source ([suayla.com](https://suayla.com/pages/suay-community-mask-coalition)) mentions specific shop towel brands that can provide 87% particle filtration.
 
 ### Materials in pictures
 [<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Materials%20table.png?raw=true">](https://sites.google.com/view/material-filter-testing/home)

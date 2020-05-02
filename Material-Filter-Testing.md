@@ -29,6 +29,7 @@ Thanks to [Jason Tongbai](https://www.facebook.com/jason.tongbai) who started a 
 The results have been moved to a [site that links to the Google docs](https://sites.google.com/view/material-filter-testing/home), which updates dynamically as new materials are added.
 
 #### Notes
+* Some materials tested consistently and some didn't showing that our setup can still create consistency therefore it's likely it's the material that is inconsistent. (particles in the room do vary.)
 * According to [this source](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7094991/), it seems we care the most to filter out the 1-10 micro meter sized particles which the top 3 mask filters do well.
 * Every paper towel brand will surely perform differently. Unfortunately we no longer have the packaging of this particular paper towel.
 

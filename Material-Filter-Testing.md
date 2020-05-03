@@ -33,7 +33,7 @@ The results have been moved to a [site that links to the Google docs](https://si
 * According to [this source](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7094991/), it seems we care the most to filter out the 1-10 micro meter sized particles which the top 3 mask filters do well.
 * Every paper towel brand will surely perform differently. Unfortunately we no longer have the packaging of this particular paper towel.
 * 2 mask samples were tested at the seams and the seams seem to make the material's filter capability stronger or the same! (over 10 measurements)
-* We have to be careful that there is enough particles at the 10um. We've added a humidifier in the setup.
+* We have to be careful that there is enough particles at the 10um. We've added a humidifier in the breathability test rig setup.
 
 ### Materials in pictures
 [<img src="https://github.com/jcl5m1/ventilator/blob/master/images/filter_images/Materials%20table.png?raw=true">](https://sites.google.com/view/material-filter-testing/home)

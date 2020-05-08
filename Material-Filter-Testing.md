@@ -31,7 +31,7 @@ The results have been moved to a [site that links to the Google docs](https://si
 #### Notes
 * According to [this source](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7094991/), it seems we care the most to filter out the 1-10 micro meter sized particles which the top 3 mask filters do well.
 * Some materials tested consistently and some didn't showing that our setup can still create consistency therefore it's likely it's the material that is inconsistent. (particles in the room do vary.)
-* Every paper towel brand will surely perform differently. Unfortunately we no longer have the packaging of one of the paper towel brand tested.
+* A material's performance, especially non certified material, may differ across different sheets or different parts of the material.
 * 2 mask samples were tested at the seams and the seams seem to make the material's filter capability stronger or the same! (over 10 measurements)
 * We have to be careful that there is enough particles at the 10um. We've added a humidifier in the breathability test rig setup.
 

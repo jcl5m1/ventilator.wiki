@@ -33,7 +33,7 @@ Coming soon.
 
 ## Results so far:  [Check Here](https://sites.google.com/view/material-filter-testing/home)
 
-The results have been moved to a [site that links to the Google docs](https://sites.google.com/view/material-filter-testing/home), which updates dynamically as new materials are added.
+Results are here on [this site that links to the Google sheet](https://sites.google.com/view/material-filter-testing/home), which updates dynamically as new materials or tests are collected.
 
 #### Notes
 * According to [this source](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7094991/), it seems we care the most to filter out the 1-10 micro meter sized particles which the top 3 mask filters do well.

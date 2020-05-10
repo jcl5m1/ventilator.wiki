@@ -13,7 +13,7 @@ The simplifications are:
 4. Our target flow rate was 90L/min, which 3.17 ft^3/min also from the reference.  Which is comparable to a strong breath.
 
 Here is a picture of the test fixture tasking a sample.  Here's a [video of the sampling process](https://youtu.be/tNbZ7Z9Q-W4).
-[<img src="https://lh3.googleusercontent.com/DMmBSagM1g2jiHng_br9gc8w1H7ZLo4jHL1ZpfV5ZkLrOtXFDvYzBfOdxkjBBqvlnd2StE80qxtvPjEPn9_94HhqlcCDHHNFaY8SMRG9HOxwgqxxPOkz9VrEL8yJFNYxpdi3COzX8Z2lT30CwGLDeUduCwshibAgeBoLLX6cOd49xOMPRu4Haccka24SA2C4pB0SdKZrMYutQ7py4GAbO5fBMyrqGH9pNqJvj-zM8KuDfTOb1W7k_Fj8ayCw04lYMyw6ri8KuAsrN0cry5FeEQLclVKSJF4aB4m2Tc_hp1-EqxUkkWZX1ew9s_VjU2vymBpqUpDol_uLtrtNcFTe2_sczA2ItbDGQgwanIgCgLO0yYJBaS4rqszWQxi5ZCjcP8sc0Eci2h2I8jbE6AoEShBroOkzhKXMKZTuaxQy8HKq4XJ2s5YDZudxFIbnd7zmjLOUGcch8faQRixcToTEnUc2ZdH5DJFbljlaur5f4qd35ZUZkEd92mFwfx-GKzUBUfBLt01yyWRdp_F6o-JuUKXmxsetDtl3PgWcNVlRlu5BQhGnx1j-esLCUMOVe6SlDwV-gkjcOH0rXEcuDAiyPZqcVKXlw9UJDAEyLfGrt4vMWfRPsmL5lYiCNbdc7WItHPFK8UiCqAVDyFjv1B0OSCT2-T2JtfTa7cSd--1Idye1DMl0rGjSUg3jzLrqd5M=w1145-h859-no?authuser=0">](https://youtu.be/tNbZ7Z9Q-W4)
+[<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_setup.jpg?raw=true">](https://youtu.be/tNbZ7Z9Q-W4)
 
 # How it works
 

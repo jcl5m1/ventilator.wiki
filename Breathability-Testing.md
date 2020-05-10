@@ -6,4 +6,10 @@ Below is a schematic of our breathability test setup:
 
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability.jpg?raw=true">
 
+The simplifications are:
+1. We couldn't find a regulatable particle generator.  The fog machine, and humidifier both trigger oversaturation of our particle counter.  So, we just used ambient air on the intake.  
+2. Our particle counter uses a small pump to pull air into the sampling chamber, but when we had the particular counter on the negative pressure side of the filter, it was giving us erratic readings.  Likely, the pump in the particle counter was not strong enough to overcome the negative pressure and possible air was being pulled backwards through the sampling chamber.  So, we decided to separate breathability from our existing particular filter results at 3L/min of flow. 
+
+Here is a picture of the test fixture tasking a sample.
 <img src="https://lh3.googleusercontent.com/SsoOoJjVchM9aRj4eIVYMsJvjfwN1BHUdA06laQqp-rqFRa4atK08AyAHswjpS1Tmf6R7-F7EQG6K3JPhvBg1R-aQuE43Zso36eyOTd4v_rTWAOIbvbtb12U_RzbWzn5dOtWZ3xqhkvv_exjNz6YRdUCstxticz1qWG-55dx3J2q3wAnvu1RWBlBfQ92q5MZQlgzQ5oNx5XMbjflnu8d89VVo7c6GHoA5wwQMNc-QG7LSH8b71jPAnBSn56IWg0iGfB1PR0KAAFrO4CpNxbZMT5SQZ8Hf2ZUHZA6pgKuOgANCdNeivpOVjDZj-bdfkt_XutSGtkwoRseUGkH77rj7zzx4L_puJR1Tm5m5ny4ft3qumu4zlubjiEjiN1vXlrj6KsYsnDUN7PJS5Y-83fIOWLMvCtRmrXvwDE2mPY1e4LDVa3MneybpkSrOXBFTNZA8y-gha6D5ZVkJ1-MyY9nnc11Sa3EUmhCRCs24KIhCZdA90B4xkyN8g_NyGv_V0yOJ081mM1JyCuARjVzXFsFO4PGwSDmSHfSstg7kzlAVM7iC_1dvCKKv14omF_Kjm5iZvr8ZBFcIbxbV3pFezAApV9zsdkdIxjrXy0Md5AougkVnKxsw6ERegFmYAAnL9QmHur5_j4RoEoEqWN-PZOTc5faFvEPypswHoClp-y6Czhdf3t4Mje3SgbFhUm49ho=w1145-h859-no?authuser=0">
+

@@ -45,6 +45,7 @@ It's a relatively simple circuit just with lots of connections.  I created a PCB
 # 3D printable parts
 
 Here's a link to [downloadable files for the parts](https://a360.co/2YXo8JX).
+
 <img =src"https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_3D_parts.png?raw=true">
 
 The main chamber is attached to the intake of the blower and liberal amount of hot glue to ensure and air-tight bond. The pressure sensor is also hot-glued into place in bottom port, covering the hole.  The bolt flange is assembled as 4 pieces that sit around the intake port

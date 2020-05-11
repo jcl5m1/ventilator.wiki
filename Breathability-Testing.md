@@ -33,7 +33,7 @@ Here is a picture of the test fixture tasking a sample.  Here's a [video of the 
 
 I use an online tool called EasyEDA to create my circuits.  [Here is the link to this project](https://easyeda.com/jcl5m1/breahtability_controller).   Since we have couple of 5V I2C devices (LCD display, and flow sensor) and a 3.3V I2C device (baro sensor) we need several I2C SDA/SCL pins, 5V, 3.3V, and ground connections.  There's also connection for the button, and the blower ESC.
 
-<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_circuit.png?raw=true">
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_circuit2.jpg?raw=true">
 
 It's a relatively simple circuit just with lots of connections.  I created a PCB since I have a [small mill](https://www.bantamtools.com/machines/basic-desktop-pcb-milling-machine), but this is very optional.  Though even with the PCB, it's still looks a bit messy with all the wires.   It is helpful to use double-sided foam tape or [VHB tape[(https://www.amazon.com/3M-Scotch-5952-VHB-Tape/dp/B01BU7038A) to hold at the parts steady, and prevent damage/shorts from manipulating the wires and connectors too much.  Connectors are a common failure point of any electrical system.
 <table border=0>

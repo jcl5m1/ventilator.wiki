@@ -25,3 +25,19 @@ Here is a picture of the test fixture tasking a sample.  Here's a [video of the 
 * I used a variable [DC power supply](https://www.amazon.com/gp/product/B07QVXYBDC/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) set at 16v volts to give the blower motor plenty of power.  Note, the Arduino Nano's voltage regulator has a maximum of 16v, so if you set the output voltage too high. You may break your Nano onboard regulator.
 * As a button, I used a [long lever switch](https://www.amazon.com/gp/product/B00H53DZE8/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) because they are easy to press.
 * The sample ring clamp uses a medium sized [spring work clamp](https://www.amazon.com/gp/product/B0109K8F3O/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+* the remaining parts are 3D printed.  This is the main body and the ring clamp part1 and part2 and bolt flange.
+
+# Circuit Design
+
+I use an online tool called EasyEDA to create my circuits.  [Here is the link to this project](https://easyeda.com/jcl5m1/breahtability_controller).   Since we have couple of 5V I2C devices (LCD display, and flow sensor) and a 3.3V I2C device (baro sensor) we need several I2C SDA/SCL pins, 5V, 3.3V, and ground connections.  There's also connection for the button, and the blower ESC.
+
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_circuit.png?raw=true">
+
+<table>
+<tr>
+<td>
+
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_pcb_assembly.jpg?raw=true">
+</td><td>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_pcb.png?raw=true">
+</td></tr></table>

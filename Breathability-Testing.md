@@ -2,6 +2,8 @@ Since we began testing the [filtration performance of different materials](https
 
 The approximate basis for our test setup was [this paper](https://pubs.acs.org/doi/10.1021/acsnano.0c03252).  However, with several simplifications because we could find a stable particle generator that didn't saturate our [particle counter](https://github.com/jcl5m1/ventilator/wiki/Material-Filter-Testing).  We also didn't have large sample of all materials that were flat can could be wrapped over a large port. 
 
+For the auto-updated testing result, [please go to this page](https://sites.google.com/view/material-filter-testing/home).
+
 Below is a schematic of our breathability test setup:
 
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability.jpg?raw=true">
@@ -33,7 +35,7 @@ I use an online tool called EasyEDA to create my circuits.  [Here is the link to
 
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_circuit.png?raw=true">
 
-It's a relatively simple circuit just with lots of connections.  I created a PCB since I have a [small mill](https://www.bantamtools.com/machines/basic-desktop-pcb-milling-machine), but this is very optional.  Though even with the PCB, it's still looks a bit messy with all the wires.
+It's a relatively simple circuit just with lots of connections.  I created a PCB since I have a [small mill](https://www.bantamtools.com/machines/basic-desktop-pcb-milling-machine), but this is very optional.  Though even with the PCB, it's still looks a bit messy with all the wires.   It is helpful to use double-sided foam tape or [VHB tape[(https://www.amazon.com/3M-Scotch-5952-VHB-Tape/dp/B01BU7038A) to hold at the parts steady, and prevent damage/shorts from manipulating the wires and connectors too much.  Connectors are a common failure point of any electrical system.
 <table border=0>
 <tr><td>
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_pcb.png?raw=true" max-height=300>
@@ -45,8 +47,7 @@ It's a relatively simple circuit just with lots of connections.  I created a PCB
 # 3D printable parts
 
 Here's a link to [downloadable files for the parts](https://a360.co/2YXo8JX).
-
-<img =src"https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_3D_parts.png?raw=true">
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_3D_parts.png?raw=true">
 
 The main chamber is attached to the intake of the blower and liberal amount of hot glue to ensure and air-tight bond. The pressure sensor is also hot-glued into place in bottom port, covering the hole.  The bolt flange is assembled as 4 pieces that sit around the intake port
 
@@ -58,7 +59,7 @@ The main chamber is attached to the intake of the blower and liberal amount of h
 </td></tr>
 </table>
 
-A spring clamp (with the rubber tips removed) is used with the ring clamp parts to help secure the sample around the intake port with repeatable pressure around the rim.  The bottom part of the clamp has grooves to center the clamps on the round bolts heads on the bolt flange.  This helps self-center the ring over the intake port when you can't see it though the material sample.
+A spring clamp (with the rubber tips removed) is used with the ring clamp parts to help secure the sample around the intake port with repeatable pressure around the rim.  The bottom part of the clamp has grooves to center the clamps on the round bolts heads on the bolt flange.  This helps self-center the ring over the intake port when you can't see it under the material sample.
 
 <table border=0>
 <tr><td>
@@ -67,3 +68,25 @@ A spring clamp (with the rubber tips removed) is used with the ring clamp parts 
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/clamped.jpg?raw=true" max-height=500>
 </td></tr>
 </table>
+
+# Firmware
+
+The firmware for the Arduino Nano is [located here](https://github.com/jcl5m1/ventilator/tree/master/breathability_control).   It initializes the flow sensor, the pressure sensor - zeroing on boot up, and the blower ESC.  Then it switches over to measuring mode. Press the lever switch to cycle between target flow rate.  It is set to 0L/min, 34L/min, and 90L/min per the reference paper.  It uses a very simple [PD control](https://en.wikipedia.org/wiki/PID_controller) to adjust the blower speed so that the measured flow rate will be the target flow rate.  The display shows the target flow, current measured flow, current pressure in the main chamber, and the whether the system has stabilized and is ready for a reading, or if it is still adjusting the blower speed.
+
+
+<table border=0>
+<tr><td>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/init_screen.jpg?raw=true" max-height=500>
+</td><td>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/adjusting.jpg?raw=true" max-height=500>
+</td></tr>
+</table>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/ready.jpg?raw=true">
+
+Here's a [video of the sampling process](https://youtu.be/tNbZ7Z9Q-W4).  Once the flow stabilizes, the readout is the pressure required to reach the required flow rate.  The lower negative pressure the more effort it takes to pull air through the sample material. So the close this number is to zero, the better.
+
+It only takes 3-4 seconds for it to adjust the blower speed and stabilize, making it fairly quick to sample multiple areas of the material, and switch materials.  The pressure is very quite a bit based on how tightly held the material is held, if there are wrinkles and seems in the sample area.  Even moving to different parts of the sample without any visual differences can result in 10% changes.  So how the mask fits on your face, and how much surface area is being used will greatly affect the breathability of a material. 
+
+# Results - [link](https://sites.google.com/view/material-filter-testing/home)
+
+We are continuously testing new materials as people send them to us, for the [auto-updated report please go to this site.](https://sites.google.com/view/material-filter-testing/home)

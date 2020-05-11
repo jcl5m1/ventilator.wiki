@@ -23,4 +23,5 @@ Here is a picture of the test fixture tasking a sample.  Here's a [video of the 
 * pressure sensor is an [MS5611 24-bit barometric sensor](https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5611-01BA03&DocType=Data+Sheet&DocLang=English).  This is a 3.3v I2C device.
 * The display is a [4 row LCD Display](https://www.amazon.com/gp/product/B07TXBV8MS/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) also very easy to interface with over I2C.
 * I used a variable [DC power supply](https://www.amazon.com/gp/product/B07QVXYBDC/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) set at 16v volts to give the blower motor plenty of power.  Note, the Arduino Nano's voltage regulator has a maximum of 16v, so if you set the output voltage too high. You may break your Nano onboard regulator.
-* As a button, i just used a [long lever switch](https://www.amazon.com/gp/product/B00H53DZE8/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) because they are easy to press.
+* As a button, I used a [long lever switch](https://www.amazon.com/gp/product/B00H53DZE8/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) because they are easy to press.
+* The sample ring clamp uses a medium sized [spring work clamp](https://www.amazon.com/gp/product/B0109K8F3O/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)

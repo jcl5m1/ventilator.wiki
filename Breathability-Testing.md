@@ -36,9 +36,9 @@ I use an online tool called EasyEDA to create my circuits.  [Here is the link to
 It's a relatively simple circuit just with lots of connections.  I created a PCB since I have a [small mill](https://www.bantamtools.com/machines/basic-desktop-pcb-milling-machine), but this is very optional.  Though even with the PCB, it's still looks a bit messy with all the wires.
 <table border=0>
 <tr><td>
-<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_pcb.png?raw=true" height=300>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_pcb.png?raw=true" max-height=300>
 </td><td>
-<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_pcb_assembly.jpg?raw=true" height=300>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_pcb_assembly.jpg?raw=true" max-height=300>
 </td></tr>
 </table>
 
@@ -51,9 +51,9 @@ The main chamber is attached to the intake of the blower and liberal amount of h
 
 <table border=0>
 <tr><td>
-<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/main_chamber.jpg?raw=true" height=500>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/main_chamber.jpg?raw=true" max-height=500>
 </td><td>
-<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/top_view.jpg?raw=true" height=500>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/top_view.jpg?raw=true" max-height=500>
 </td></tr>
 </table>
 
@@ -61,8 +61,8 @@ A spring clamp (with the rubber tips removed) is used with the ring clamp parts 
 
 <table border=0>
 <tr><td>
-<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/clamp_open.jpg?raw=true" height=500>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/clamp_open.jpg?raw=true" max-height=500>
 </td><td>
-<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/clamped.jpg?raw=true" height=500>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/clamped.jpg?raw=true" max-height=500>
 </td></tr>
 </table>

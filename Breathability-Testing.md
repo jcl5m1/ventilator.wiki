@@ -25,7 +25,7 @@ Here is a picture of the test fixture tasking a sample.  Here's a [video of the 
 * I used a variable [DC power supply](https://www.amazon.com/gp/product/B07QVXYBDC/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) set at 16v volts to give the blower motor plenty of power.  Note, the Arduino Nano's voltage regulator has a maximum of 16v, so if you set the output voltage too high. You may break your Nano onboard regulator.
 * As a button, I used a [long lever switch](https://www.amazon.com/gp/product/B00H53DZE8/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) because they are easy to press.
 * The sample ring clamp uses a medium sized [spring work clamp](https://www.amazon.com/gp/product/B0109K8F3O/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
-* the remaining parts are 3D printed.  This is the main body and the ring clamp part1 and part2 and bolt flange.
+* the remaining parts are [3D printable](https://a360.co/2YXo8JX).  This is the main body and the ring clamp part1 and part2 and bolt flange.
 
 # Circuit Design
 
@@ -33,8 +33,8 @@ I use an online tool called EasyEDA to create my circuits.  [Here is the link to
 
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_circuit.png?raw=true">
 
-It's a relatively simple circuit just with lots of connections.  I created a PCB since I have a mill at home, but this is very optional.  Even with the PCB, tit's still looks kind of messy with all the wires.
-<table>
+It's a relatively simple circuit just with lots of connections.  I created a PCB since I have a [small mill](https://www.bantamtools.com/machines/basic-desktop-pcb-milling-machine), but this is very optional.  Though even with the PCB, it's still looks a bit messy with all the wires.
+<table border=0>
 <tr><td>
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_pcb.png?raw=true" height=300>
 </td><td>
@@ -44,3 +44,25 @@ It's a relatively simple circuit just with lots of connections.  I created a PCB
 
 # 3D printable parts
 
+Here's a link to [downloadable files for the parts](https://a360.co/2YXo8JX).
+<img =src"https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_3D_parts.png?raw=true">
+
+The main chamber is attached to the intake of the blower and liberal amount of hot glue to ensure and air-tight bond. The pressure sensor is also hot-glued into place in bottom port, covering the hole.  The bolt flange is assembled as 4 pieces that sit around the intake port
+
+<table border=0>
+<tr><td>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/main_chamber.jpg?raw=true" height=500>
+</td><td>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/top_view.jpg?raw=true" height=500>
+</td></tr>
+</table>
+
+A spring clamp (with the rubber tips removed) is used with the ring clamp parts to help secure the sample around the intake port with repeatable pressure around the rim.  The bottom part of the clamp has grooves to center the clamps on the round bolts heads on the bolt flange.  This helps self-center the ring over the intake port when you can't see it though the material sample.
+
+<table border=0>
+<tr><td>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/clamp_open.jpg?raw=true" height=500>
+</td><td>
+<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/clamped.jpg?raw=true" height=500>
+</td></tr>
+</table>

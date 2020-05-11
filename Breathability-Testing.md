@@ -15,6 +15,11 @@ The simplifications are:
 Here is a picture of the test fixture tasking a sample.  Here's a [video of the sampling process](https://youtu.be/tNbZ7Z9Q-W4).
 [<img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_setup.jpg?raw=true">](https://youtu.be/tNbZ7Z9Q-W4)
 
-# How it works
+# Parts
 
-This uses an Arduino
+* The controller is an [Arduino Nano](https://www.amazon.com/Arduino-Board-ATmega328P-Without-Compatible/dp/B07XVYBR9Y/ref=sr_1_2_sspa?dchild=1&keywords=arduino+nano&qid=1589154997&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExQTY1VklHODlFNzM5JmVuY3J5cHRlZElkPUEwNjAwNjQ4MlVBRFdHRjFOR0ZHTiZlbmNyeXB0ZWRBZElkPUEwMDE0MzA0Mk83NDlPMzVJMFZaTSZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=)
+* the blower from an old [Respironics CPAP](https://serfinitymedical.com/products/respironics-blower-kit-bipap-remstar-2-xx-respironics-1080758_b-993321?variant=30879544148043&gclid=Cj0KCQjwzN71BRCOARIsAF8pjfjRqzVly3BWRmaxTvL_2EEdJCx3jxcQQ6nVmQ5KwOqb8YQy6sAkVlsaAiD-EALw_wcB) that I had.  It possible to used CPAPson [eBay for around $80](https://www.ebay.com/itm/RESPIRONICS-REMstar-Plus-M-Series-Heated-Humidifier-Sleep-aid-1022334/124180934674?hash=item1ce9c2b012:g:LHoAAOSwnP1etfuq) or just a similar blower for around [$30 on Alibaba](https://www.alibaba.com/showroom/cpap-blower.html).  My blower could be controlled using a standard hobby brushless DC ESC [like this one](https://www.amazon.com/Brushless-Electric-Controller-Skywalker-Helicopter/dp/B07CB9Z8S4/ref=sr_1_1?dchild=1&keywords=BLDC+ESC&qid=1589155479&refinements=p_85%3A2470955011&rnid=2470954011&rps=1&sr=8-1), but I think many would work. 
+* the flow sensor is a [Sensirion SFM3200](https://www.sensirion.com/en/flow-sensors/mass-flow-meters-for-high-precise-measurement-of-gases/flow-sensor-sfm3200-for-a-superior-performance-at-low-flows/) and is a fairly easy to use 5V I2C device.  You can get this from Arrow or Digikey.
+* pressure sensor is an [MS5611 24-bit barometric sensor](https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5611-01BA03&DocType=Data+Sheet&DocLang=English).  This is a 3.3v I2C device.
+
+* This uses an Arduino

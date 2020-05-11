@@ -33,12 +33,11 @@ I use an online tool called EasyEDA to create my circuits.  [Here is the link to
 
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_circuit.png?raw=true">
 
-It's a relatively simple circuit just with lots of connections.  I created a PCB since I have a mill, but this is very optional.
+It's a relatively simple circuit just with lots of connections.  I created a PCB since I have a mill at home, but this is very optional.  Even with the PCB, there are several wires.
 <table>
-<tr>
-<td>
+<tr><td>
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_pcb.png?raw=true" height=300>
 </td><td>
 <img src="https://github.com/jcl5m1/ventilator/blob/master/images/breathability/breathability_pcb_assembly.jpg?raw=true" height=300>
-
-</td></tr></table>
+</td></tr>
+</table>
